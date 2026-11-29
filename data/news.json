@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:15:17.970Z",
+  "updatedAt": "2026-11-29T15:47:50.079Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -22,7 +22,14 @@
   ],
   "items": [
     {
-      "title": "Frustrated Antonelli left unhappy with Mercedes decision",
+      "title": "Qatar GP: Russell heads Antonelli on front row with Mercedes rivals in behind LIVE!",
+      "link": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T14:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Can Russell end bruising week with big win after Antonelli’s annoyance?",
       "link": "https://www.skysports.com/f1/news/12433/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position",
       "source": "Sky Sports F1",
       "publishedAt": "2026-11-28T21:50:00.000Z",
@@ -50,7 +57,7 @@
       "summary": ""
     },
     {
-      "title": "Qatar Grand Prix - Qualifying Highlights",
+      "title": "Qatar Grand Prix: Qualifying highlights",
       "link": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
       "source": "Sky Sports F1",
       "publishedAt": "2026-11-28T19:13:00.000Z",
@@ -141,13 +148,6 @@
       "summary": "Formula 1 returns to the Middle East this weekend for the first time since pre-season testing in February for back-to-back races to finish the 2026 campaign."
     },
     {
-      "title": "Williams handed penalties after minor breach of cost cap",
-      "link": "https://www.skysports.com/f1/news/12433/13616434/williams-in-minor-breach-of-f1-cost-cap-and-take-financial-and-wind-tunnel-time-penalties",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-25T16:17:00.000Z",
-      "summary": "Williams have been given financial and aerodynamic testing penalties after committing a minor overspend breach of Formula 1's cost cap for the 2025 season."
-    },
-    {
       "title": "Do Ferrari need to make Hamilton their No 1 driver?",
       "link": "https://www.skysports.com/f1/news/12433/13616299/what-next-for-ferrari-after-charles-leclerc-lewis-hamiltons-latest-collision-with-no-1-driver-and-consequences-up-for-debate",
       "source": "Sky Sports F1",
@@ -225,6 +225,55 @@
       "summary": "After completing more than 100 kilometres during the first free practice session at the Mexico Grand Prix, Colton Herta appeared to have 40 superlicence points to his name, which would be enough to qualify for the docum…"
     },
     {
+      "title": "OFFICIAL GRID: Who starts where for the Qatar Grand Prix",
+      "link": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-qatar-after-camara-and-perez-penalties.3azM74UqadmNHBcFAOlNSX",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "The full official starting order for the 2026 Qatar Grand Prix."
+    },
+    {
+      "title": "LIVE COVERAGE: All the action from the 2026 Qatar Grand Prix",
+      "link": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-qatar-airways-qatar-grand-prix-2026.75GqbyYJvwzMjkX8qQMScp",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Live coverage of Sunday's Formula 1 Qatar Airways Qatar Grand Prix 2026."
+    },
+    {
+      "title": "Our final Qatar Grand Prix betting predictions",
+      "link": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Our expert betting writers bring you their final predictions and latest odds before the Qatar Grand Prix."
+    },
+    {
+      "title": "Our Qatar GP Bet Builder as Russell starts on pole",
+      "link": "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "We have picked a five-leg Bet Builder for Qatar, including podium and top-six finish selections."
+    },
+    {
+      "title": "F1 drivers pay tribute to retiring MotoGP legend Marquez",
+      "link": "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Drivers have paid tribute to legendary motorcycle racer Marc Marquez, who recently announced his retirement after winning a record-equalling eighth MotoGP title."
+    },
+    {
+      "title": "Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
+      "link": "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Haas' Ollie Bearman executed a superb lap to qualify P11 for the Qatar Grand Prix."
+    },
+    {
+      "title": "Gasly identifies where Alpine are lacking in Qatar",
+      "link": "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Pierre Gasly and Franco Colapinto reflected on a challenging Qualifying for the Qatar Grand Prix as Alpine struggled to replicate their impressive Las Vegas form."
+    },
+    {
       "title": "What are the tyre strategy options for the Qatar Grand Prix?",
       "link": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
       "source": "Formula 1 Official",
@@ -244,55 +293,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance."
-    },
-    {
-      "title": "What the teams said – Qualifying in Qatar",
-      "link": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "The drivers and teams report back on all the action from final practice and Qualifying at the Lusail International Circuit, ahead of the 2026 Qatar Grand Prix."
-    },
-    {
-      "title": "Lindblad reacts to Qatar Qualifying after outpacing a Ferrari",
-      "link": "https://www.formula1.com/en/latest/article/lindblad-explains-what-made-a-big-difference-after-outpacing-a-ferrari-in-qatar-qualifying.9OF0kZXvvc3VUjgjoT8Ji",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "It was a solid Qualifying for Racing Bulls at the Qatar Grand Prix, with Arvid Lindblad splitting the Ferrari cars in P8 while Liam Lawson followed in P10."
-    },
-    {
-      "title": "Antonelli questions Mercedes’ Qualifying run plan in Qatar",
-      "link": "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Kimi Antonelli has called for a review of Mercedes’ Qualifying run plan after missing out on pole position to team mate George Russell in Qatar."
-    },
-    {
-      "title": "Mercedes 'in another category' in Qatar – Norris",
-      "link": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Lando Norris has praised McLaren's Qualifying performance in Qatar but is doubtful the team can challenge Mercedes for victory on Sunday."
-    },
-    {
-      "title": "Leclerc explains the ‘problem’ that impacted Qatar Qualifying",
-      "link": "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Charles Leclerc has identified what affected Ferrari’s pace as they were limited to P7 and P9 in Qualifying for the Qatar Grand Prix."
-    },
-    {
-      "title": "Red Bull 'not quick enough' in Qatar Qualifying – Verstappen",
-      "link": "https://www.formula1.com/en/latest/article/were-not-quick-enough-verstappen-laments-red-bulls-lack-of-pace-in-qatar-gp-qualifying.4MXc5z8aK8D4Mn5MG1a2ix",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Max Verstappen believes that Red Bull are \"not quick enough\" ahead of the Qatar Grand Prix, with the Dutchman and team mate Isack Hadjar set to start on the third row of the grid."
-    },
-    {
-      "title": "Camara handed penalty after Qatar Qualifying incident",
-      "link": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Haas' Rafael Camara is set to serve a penalty following an incident during Q2 of Qualifying for the Qatar Grand Prix."
     }
   ]
 }
