@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:47:50.079Z",
+  "updatedAt": "2026-11-29T22:32:57.325Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -22,18 +22,67 @@
   ],
   "items": [
     {
-      "title": "Qatar GP: Russell heads Antonelli on front row with Mercedes rivals in behind LIVE!",
+      "title": "Russell: I didn't want to be 'gifted' Qatar GP win from Antonelli",
+      "link": "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T21:15:00.000Z",
+      "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win."
+    },
+    {
+      "title": "'Why risk it?' - Hamilton defends Ferrari call to hold position",
+      "link": "https://www.skysports.com/f1/news/12433/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T21:00:00.000Z",
+      "summary": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents after Charles Leclerc finished on his tail for sixth place."
+    },
+    {
+      "title": "Racing Bulls pair Lawson, Lindblad to review Qatar GP contact",
       "link": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
       "source": "Sky Sports F1",
-      "publishedAt": "2026-11-29T14:00:00.000Z",
+      "publishedAt": "2026-11-29T21:00:00.000Z",
       "summary": ""
     },
     {
-      "title": "Can Russell end bruising week with big win after Antonelli’s annoyance?",
-      "link": "https://www.skysports.com/f1/news/12433/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position",
+      "title": "Qatar Grand Prix: Race highlights",
+      "link": "https://www.skysports.com/watch/video/13618087/qatar-grand-prix-race-highlights",
       "source": "Sky Sports F1",
-      "publishedAt": "2026-11-28T21:50:00.000Z",
-      "summary": "A frustrated Kimi Antonelli said he wanted to \"review\" with Mercedes why they did not grant his track-positioning request for the final run of a Qatar Grand Prix qualifying session in which he was beaten to pole positio…"
+      "publishedAt": "2026-11-29T17:43:00.000Z",
+      "summary": "Highlights from the 2026 Qatar Grand Prix."
+    },
+    {
+      "title": "Antonelli wins Qatar GP after damage scuppers Russell",
+      "link": "https://www.skysports.com/f1/news/12433/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T17:40:00.000Z",
+      "summary": "World champion Kimi Antonelli claimed a fortuitous victory over George Russell in the Qatar Grand Prix after damage from debris slowed his Mercedes team-mate's car."
+    },
+    {
+      "title": "Antonelli offers to give Russell win",
+      "link": "https://www.skysports.com/watch/video/13618082/qatar-gp-kimi-antonelli-offers-to-give-win-to-george-russell-in-wholesome-gesture",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T17:32:00.000Z",
+      "summary": "Kimi Antonelli offered to hand over his win to George Russell, although Mercedes advised against it due to Russell's time deficit."
+    },
+    {
+      "title": "How Russell lost Qatar lead as team struggled to remove debris",
+      "link": "https://www.skysports.com/watch/video/13618064/qatar-gp-george-russell-loses-lead-after-team-struggle-to-remove-debris-from-car",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T16:58:00.000Z",
+      "summary": "George Russell was forced to pit during the Qatar GP so the Mercedes team could remove debris stuck in his car."
+    },
+    {
+      "title": "Hamilton confused by pit call as Leclerc gets a slow stop!",
+      "link": "https://www.skysports.com/watch/video/13618048/qatar-gp-more-disaster-lewis-hamilton-confused-by-pit-call-as-charles-leclerc-gets-a-slow-stop",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T16:34:00.000Z",
+      "summary": "Lewis Hamilton was left confused after Ferrari stayed out during the VSC, followed by more disaster as Charles Leclerc got a slow stop in the pits."
+    },
+    {
+      "title": "Opening lap carnage! Lindblad obliterates marker board as Hamilton passes Leclerc",
+      "link": "https://www.skysports.com/watch/video/13618022/qatar-gp-russell-holds-lead-as-hamilton-passes-leclerc-on-opening-lap",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-11-29T16:08:00.000Z",
+      "summary": "George Russell holds the lead on the opening lap of the Qatar GP, as Lewis Hamilton gets past Charles Leclerc."
     },
     {
       "title": "Russell bounces back by beating Antonelli to Qatar GP pole",
@@ -71,20 +120,6 @@
       "summary": "Kimi Antonelli outpaced Mercedes team-mate George Russell in final practice for the Qatar Grand Prix as the Silver Arrows continued to dominate."
     },
     {
-      "title": "'A bit strange' - Leclerc seeking outlier to catch Mercedes in Qatar",
-      "link": "https://www.skysports.com/f1/news/12433/13617143/charles-leclerc-seeking-outlier-as-ferrari-mclaren-red-bull-try-to-catch-mercedes-at-qatar-grand-prix",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-27T20:20:00.000Z",
-      "summary": "Charles Leclerc believes an “outlier” has given Mercedes a “massive” advantage at the Qatar Grand Prix, after Kimi Antonelli and George Russell dominated Friday’s practice sessions."
-    },
-    {
-      "title": "Antonelli: Pole battle will be close between me and Russell",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617151/f1-qatar-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-at-lusail-international-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-27T19:50:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "Audi lose appeal against Tsunoda over Italian GP aborted start",
       "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
       "source": "Sky Sports F1",
@@ -92,25 +127,11 @@
       "summary": ""
     },
     {
-      "title": "Big spins and Verstappen-Hamilton near miss in dramatic Qatar practice",
-      "link": "https://www.skysports.com/watch/video/13617299/qatar-grand-prix-practice-highlights",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-27T18:26:00.000Z",
-      "summary": "Highlights from Friday's practice sessions at the Qatar Grand Prix."
-    },
-    {
       "title": "Antonelli completes Qatar Friday practice double for dominant Mercedes",
       "link": "https://www.skysports.com/f1/news/12433/13617140/qatar-gp-kimi-antonelli-completes-friday-practice-double-as-mercedes-dominate-despite-red-flag-interruptions",
       "source": "Sky Sports F1",
       "publishedAt": "2026-11-27T18:20:00.000Z",
       "summary": "Kimi Antonelli topped his team-mate George Russell in both of Friday's practice sessions at the Qatar Grand Prix as Mercedes produced a dominant showing."
-    },
-    {
-      "title": "Antonelli dominates Qatar first practice",
-      "link": "https://www.skysports.com/f1/news/12433/13617130/qatar-gp-kimi-antonelli-dominates-first-practice-from-george-russell-at-lusail-international-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-27T14:30:00.000Z",
-      "summary": "Kimi Antonelli dominated first practice for the Qatar Grand Prix as he led team-mate George Russell in a Mercedes one-two."
     },
     {
       "title": "Russell: Hamilton ruthless like Verstappen but has grace and values",
@@ -139,20 +160,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-11-26T09:00:00.000Z",
       "summary": "Haas have confirmed Oliver Bearman will stay at the team for the 2027 Formula 1 season, after protracted contract talks resulted in a one-year extension."
-    },
-    {
-      "title": "What impact will tyre-limit rule have on Qatar GP?",
-      "link": "https://www.skysports.com/f1/news/12433/13615090/qatar-gp-explaining-2026-tyre-limit-rule-and-what-impact-it-will-have-on-f1-race-weekend-at-lusail-international-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-26T06:00:00.000Z",
-      "summary": "Formula 1 returns to the Middle East this weekend for the first time since pre-season testing in February for back-to-back races to finish the 2026 campaign."
-    },
-    {
-      "title": "Do Ferrari need to make Hamilton their No 1 driver?",
-      "link": "https://www.skysports.com/f1/news/12433/13616299/what-next-for-ferrari-after-charles-leclerc-lewis-hamiltons-latest-collision-with-no-1-driver-and-consequences-up-for-debate",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-25T14:00:00.000Z",
-      "summary": "Charles Leclerc and Lewis Hamilton's latest run-in at the Las Vegas Grand Prix has ramped up scrutiny on Ferrari and what the team will do to try to avoid more costly on-track incidents between their two drivers."
     },
     {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
@@ -190,13 +197,6 @@
       "summary": "Colton Herta will end his torrid time in Formula 2 early by not returning for the final two rounds of the 2026 season following a “mutual agreement” with Hitech. The nine-time IndyCar race winner made the transition to …"
     },
     {
-      "title": "Qatar GP: UK schedule and how to watch on Sky Sports",
-      "link": "https://www.skysports.com/f1/news/12433/13613188/qatar-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-at-lusail-international-circuit-live-on-sky-sports",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-23T06:00:00.000Z",
-      "summary": "Formula 1 heads to the Middle East for the last two rounds of the 2026 season with the Qatar Grand Prix hosting the penultimate event this weekend."
-    },
-    {
       "title": "Super Formula Suzuka: Nojiri ends drought with win in season finale",
       "link": "https://www.autosport.com/super-formula/news/super-formula-suzuka-nojiri-ends-drought-with-win-in-season-finale/10876723/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -225,74 +225,74 @@
       "summary": "After completing more than 100 kilometres during the first free practice session at the Mexico Grand Prix, Colton Herta appeared to have 40 superlicence points to his name, which would be enough to qualify for the docum…"
     },
     {
-      "title": "OFFICIAL GRID: Who starts where for the Qatar Grand Prix",
-      "link": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-qatar-after-camara-and-perez-penalties.3azM74UqadmNHBcFAOlNSX",
+      "title": "All the key moments from the 2026 Qatar Grand Prix",
+      "link": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "The full official starting order for the 2026 Qatar Grand Prix."
+      "summary": "Mercedes reminded everyone why they were crowned this season’s Teams’ Champions with a superlative performance at the Qatar Grand Prix."
     },
     {
-      "title": "LIVE COVERAGE: All the action from the 2026 Qatar Grand Prix",
-      "link": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-qatar-airways-qatar-grand-prix-2026.75GqbyYJvwzMjkX8qQMScp",
+      "title": "What the teams said – Race day in Qatar",
+      "link": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Live coverage of Sunday's Formula 1 Qatar Airways Qatar Grand Prix 2026."
+      "summary": "The drivers and teams report back on all the action at the Lusail International Circuit for the 2026 Qatar Grand Prix."
     },
     {
-      "title": "Our final Qatar Grand Prix betting predictions",
-      "link": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
+      "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
+      "link": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Our expert betting writers bring you their final predictions and latest odds before the Qatar Grand Prix."
+      "summary": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell."
     },
     {
-      "title": "Our Qatar GP Bet Builder as Russell starts on pole",
-      "link": "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
+      "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
+      "link": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "We have picked a five-leg Bet Builder for Qatar, including podium and top-six finish selections."
+      "summary": "Alexander Dunne now leads the F2 championship standings after taking victory in the Qatar Feature Race."
     },
     {
-      "title": "F1 drivers pay tribute to retiring MotoGP legend Marquez",
-      "link": "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+      "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
+      "link": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Drivers have paid tribute to legendary motorcycle racer Marc Marquez, who recently announced his retirement after winning a record-equalling eighth MotoGP title."
+      "summary": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix."
     },
     {
-      "title": "Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
-      "link": "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
+      "title": "Hamilton and Leclerc explain Qatar issues amid ‘painful’ run",
+      "link": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Haas' Ollie Bearman executed a superb lap to qualify P11 for the Qatar Grand Prix."
+      "summary": "Lewis Hamilton and Charles Leclerc ended the Qatar Grand Prix in sixth and seventh respectively, a result that secured P2 for Ferrari in the Constructors' Championship."
     },
     {
-      "title": "Gasly identifies where Alpine are lacking in Qatar",
-      "link": "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
+      "title": "P3 in Qatar ‘definitely the best we could’ve done’ – Piastri",
+      "link": "https://www.formula1.com/en/latest/article/piastri-insists-p3-in-qatar-definitely-the-best-we-couldve-done-after-stressful-final-stint.2jUh2LYH3bXuBxH4axJpyJ",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Pierre Gasly and Franco Colapinto reflected on a challenging Qualifying for the Qatar Grand Prix as Alpine struggled to replicate their impressive Las Vegas form."
+      "summary": "McLaren’s Oscar Piastri maintained his record of finishing on the podium in every Qatar Grand Prix he has competed in."
     },
     {
-      "title": "What are the tyre strategy options for the Qatar Grand Prix?",
-      "link": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
+      "title": "Red Bull drivers detail damage caused to cars in Qatar GP",
+      "link": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit."
+      "summary": "Max Verstappen and Isack Hadjar have detailed the damage which both suffered in the early stages of the Qatar Grand Prix, as neither Red Bull driver managed to reach the podium."
     },
     {
-      "title": "What To Watch For in the Qatar Grand Prix",
-      "link": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
+      "title": "Russell reacts to damage ruining Qatar GP victory chances",
+      "link": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Lusail International Circuit,."
+      "summary": "After leading in the early stages of the Qatar Grand Prix, George Russell saw his race come undone after picking up damage to his Mercedes."
     },
     {
-      "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
-      "link": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20",
+      "title": "Antonelli clarifies offer to hand Russell Qatar GP win",
+      "link": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance."
+      "summary": "Although Kimi Antonelli beat George Russell to victory by a considerable margin in Qatar, he had initially been willing to let his team mate overtake him."
     }
   ]
 }
