@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:59:48.416Z",
+  "updatedAt": "2026-12-02T02:03:31.425Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,20 @@
     }
   ],
   "items": [
+    {
+      "title": "The F1 Show: Antonelli's Russell offer & have Ferrari set new ground rules?",
+      "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-01T16:36:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Hamilton reveals Ferrari power deficit to rivals",
+      "link": "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-01T06:00:00.000Z",
+      "summary": "Lewis Hamilton has revealed Ferrari face a deficit of 40 brake horsepower compared to Mercedes and Red Bull going into 2027."
+    },
     {
       "title": "'On another planet' - Was stunning Mercedes pace in Qatar a one-off?",
       "link": "https://www.skysports.com/f1/news/12433/13618327/qatar-grand-prix-was-mercedes-dominance-a-one-off-or-have-silver-arrows-reset-the-threshold-ahead-of-2027-season",
@@ -120,25 +134,11 @@
       "summary": "George Russell produced a superb performance in Qatar Grand Prix Qualifying to beat his Mercedes team-mate Kimi Antonelli to pole position."
     },
     {
-      "title": "Camara given Qatar GP three-place grid drop for impeding Bortoleto",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13617474/f1-qatar-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-formula-1-race-weekend-in-doha",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-28T20:30:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "Qatar Grand Prix: Qualifying highlights",
       "link": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
       "source": "Sky Sports F1",
       "publishedAt": "2026-11-28T19:13:00.000Z",
       "summary": "Highlights from qualifying at the 2026 Qatar Grand Prix."
-    },
-    {
-      "title": "Audi lose appeal against Tsunoda over Italian GP aborted start",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-27T19:25:00.000Z",
-      "summary": ""
     },
     {
       "title": "Russell: Hamilton ruthless like Verstappen but has grace and values",
@@ -218,74 +218,74 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
+      "link": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "We have looked at the betting markets for Qualifying at the Yas Marina Circuit and assessed the chances of the leading contenders for pole position."
+    },
+    {
+      "title": "The 5 drivers most likely to win in Abu Dhabi",
+      "link": "https://www.formula1.com/en/latest/article/the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets.5hDRHzIBhkz1oEoyKM5Jbx",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Our team look at the betting odds to find out who is most likely to win the 2026 season finale in Abu Dhabi."
+    },
+    {
+      "title": "What time is the 2026 Abu Dhabi GP and how can I watch it?",
+      "link": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Here are all the timings – along with all the additional information you need – for the 23nd Grand Prix weekend of the 2026 season from Abu Dhabi."
+    },
+    {
+      "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine?",
+      "link": "https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1 TV analyst and former Renault F1 driver Jolyon Palmer explores whether Mercedes could have handled Russell's race differently, and whether Antonelli's radio calls represented a genuine offer."
+    },
+    {
+      "title": "5 unusual ways an F1 driver missed out on victory",
+      "link": "https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Debris underneath his car put paid to George Russell's victory hopes at the Qatar Grand Prix, but he isn't the first driver to lose out on a win through unusual circumstances."
+    },
+    {
+      "title": "Who impressed our Power Rankings judges in Qatar?",
+      "link": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Find out who featured at the top of the Power Rankings table after the Qatar Grand Prix weekend."
+    },
+    {
+      "title": "How Mercedes mastered the extreme variety of track conditions",
+      "link": "https://www.formula1.com/en/latest/article/tech-weekly-how-mercedes-have-mastered-the-extreme-variety-of-track-conditions.75Hr1Yzy3BqV2oWxtPDBCi",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Mark Hughes and Giorgio Piola assess how Mercedes have adapted to different track environments in recent rounds."
+    },
+    {
+      "title": "F1 drivers who won at least 10 Grands Prix in a single season",
+      "link": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Kimi Antonelli's victory last weekend in the Qatar Grand Prix was the latest success in a season where the young Italian has broken records and joined exclusive clubs."
+    },
+    {
+      "title": "Vote for 2026 Allwyn Global Community Award champion",
+      "link": "https://www.formula1.com/en/latest/article/vote-for-2026-allwyn-global-community-award-champion.yhoIAFqlQMxzm1xtC2IPL",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Formula 1 fans can now vote for the 2026 F1 Allwyn Global Community Award champion, with seven charities from across the Grand Prix calendar in contention for the honour."
+    },
+    {
       "title": "4 Winners and 5 Losers from Qatar",
       "link": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-qatar.4SeGaRlUY7Hm9vlTLb00rZ",
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Mike Seymour selects his winners and losers from the Qatar Grand Prix at the Lusail International Circuit."
-    },
-    {
-      "title": "Abu Dhabi Grand Prix betting guide and latest odds",
-      "link": "https://www.formula1.com/en/latest/article/abu-dhabi-grand-prix-race-betting-guide-and-what-the-markets-expect-to-happen.5cVqfn5u9fwY0XfTKhOkAR",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Our experts bring you all the important betting information you need before making your predictions for Yas Marina."
-    },
-    {
-      "title": "The head-to-head battles to watch closely in Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/the-head-to-head-betting-battles-to-watch-closely-at-the-abu-dhabi-grand-prix.3lNFWsYkCuGsj9ryUhLbcM",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "The World Championship titles may have already been handed out, but there is still plenty to race for heading to the Yas Marina Circuit."
-    },
-    {
-      "title": "5 betting lessons after Antonelli wins in Qatar",
-      "link": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-kimi-antonelli-wins-the-qatar-grand-prix.2cQcvKwbZ5W8B647WwaPr1",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Formula 1’s youngest-ever World Champions stormed to another Grand Prix win, but what can bettors learn going into the final race of the 2026 season."
-    },
-    {
-      "title": "Bortoleto hopeful for Audi in championship after Qatar point",
-      "link": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Gabriel Bortoleto added to Audi's points tally with a P10 result in the Qatar Grand Prix, meaning that the team have closed in on rivals Haas in their championship fight."
-    },
-    {
-      "title": "Qatar GP 'was far worse than we thought' for Alpine",
-      "link": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Franco Colapinto and Pierre Gasly have reflected on a tough Qatar Grand Prix for Alpine, with the latter driver suggesting \"it was far worse than we thought\"."
-    },
-    {
-      "title": "Why Bearman believes Haas ‘threw away’ chance for Qatar points",
-      "link": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Ollie Bearman has explained how Haas’ strategy in Qatar cost him a place in the top 10."
-    },
-    {
-      "title": "How an 'unfortunate sequence' hindered Red Bull in Qatar",
-      "link": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Red Bull boss Laurent Mekies has clarified how \"an unfortunate sequence\" during the Qatar Grand Prix impacted both Max Verstappen and Isack Hadjar."
-    },
-    {
-      "title": "TAG Heuer retain Megan Bruce for 2027 F1 ACADEMY season",
-      "link": "https://www.formula1.com/en/latest/article/tag-heuer-retain-megan-bruce-for-2027-f1-academy-season.53BtKd6JXbzETbZzpG96Ho",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Megan Bruce will be continuing with TAG Heuer for the 2027 F1 ACADEMY season."
-    },
-    {
-      "title": "Why Stella is ‘encouraged’ ahead of McLaren’s fight with Red Bull",
-      "link": "https://www.formula1.com/en/latest/article/why-stella-is-encouraged-ahead-of-mclarens-championship-showdown-with-red-bull.5kp23twZUrWJh6Ez8FdhOE",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "McLaren drew equal on points with Red Bull at the Qatar Grand Prix, meaning that the two teams will go head-to-head in the fight for P3 at the Abu Dhabi season finale."
     }
   ]
 }
