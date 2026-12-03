@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:03:31.425Z",
+  "updatedAt": "2026-12-03T00:54:59.814Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,27 @@
     }
   ],
   "items": [
+    {
+      "title": "'All show, no substance' - Wolff hits out at Cadillac owners amid sale rumours",
+      "link": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-02T15:30:00.000Z",
+      "summary": "Mercedes chief Toto Wolff has hit out at the owners of Formula 1 rivals Cadillac amid speculation the American-owned team's majority shareholder could sell its stake just a year on from joining the grid."
+    },
+    {
+      "title": "Verstappen to compete in Daytona endurance race",
+      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "Red Bull vs McLaren 'showdown' worth millions and 2027 momentum",
+      "link": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-02T06:00:00.000Z",
+      "summary": "Formula 1's two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Ab…"
+    },
     {
       "title": "The F1 Show: Antonelli's Russell offer & have Ferrari set new ground rules?",
       "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
@@ -141,27 +162,6 @@
       "summary": "Highlights from qualifying at the 2026 Qatar Grand Prix."
     },
     {
-      "title": "Russell: Hamilton ruthless like Verstappen but has grace and values",
-      "link": "https://www.skysports.com/f1/news/12433/13616912/george-russell-says-lewis-hamilton-is-a-ruthless-competitor-like-max-verstappen-but-has-incredible-grace-and-values",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-27T12:30:00.000Z",
-      "summary": "George Russell says Lewis Hamilton is an equally \"ruthless competitor\" to Max Verstappen but that his former team-mate has \"incredible values, grace and dignity\"."
-    },
-    {
-      "title": "Leclerc denies having 'No 1 clause' in Ferrari contract",
-      "link": "https://www.skysports.com/f1/news/12433/13616753/charles-leclerc-denies-presence-of-no-1-driver-clause-in-ferrari-contract-as-he-and-lewis-hamilton-hold-good-discussions-after-collision",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-26T18:12:00.000Z",
-      "summary": "Charles Leclerc has strongly denied suggestions he has a No 1 driver clause in his Ferrari contract."
-    },
-    {
-      "title": "Bearman confirmed to stay at Haas for 2027",
-      "link": "https://www.skysports.com/f1/news/12433/13610208/oliver-bearman-to-remain-with-haas-for-2027-f1-season-after-new-contract-finally-agreed-ahead-of-qatar-gp",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-26T09:00:00.000Z",
-      "summary": "Haas have confirmed Oliver Bearman will stay at the team for the 2027 Formula 1 season, after protracted contract talks resulted in a one-year extension."
-    },
-    {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
       "link": "https://www.autosport.com/super-formula/news/luke-browning-reveals-hardest-aspect-of-maiden-super-formula-season/10877643/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -218,74 +218,74 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "Verstappen to race at Daytona 24 Hours in 2027",
+      "link": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Max Verstappen will take part in the IMSA 24 Hours of Daytona next year at the wheel of a Mercedes-AMG GT3."
+    },
+    {
+      "title": "How F1 drivers and strategists tackle the Abu Dhabi Grand Prix",
+      "link": "https://www.formula1.com/en/latest/article/the-risk-perspective-how-f1-drivers-engineers-and-strategists-tackle-the-abu-dhabi-grand-prix.7FiKwkE7oWSAx3fqwdzDUZ",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "In Formula 1, performance is decided in moments where conditions change instantly, and decisions carry consequence. The difference isn’t just speed – it’s perspective."
+    },
+    {
+      "title": "What’s still at stake at the season finale in Abu Dhabi?",
+      "link": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "There’s still plenty to be decided at the final round of the 2026 season in Abu Dhabi, from the Red Bull-McLaren contest to George Russell’s hold on P3."
+    },
+    {
+      "title": "Alonso has 'more hope now' with Aston Martin and Honda",
+      "link": "https://www.formula1.com/en/latest/article/i-have-more-hope-now-alonso-on-why-he-believes-aston-martin-and-honda-can-turn-their-fortunes-around.4cVMnfMaWaV1hG6GAQUrsO",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Fernando Alonso has explained why he believes Aston Martin and Honda can turn their fortunes around after a difficult 2026 campaign."
+    },
+    {
+      "title": "5 storylines we're excited about ahead of the Abu Dhabi GP",
+      "link": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "With 22 race weekends down, there is just one more to go. The 2026 Formula 1 season will come to a close at the Yas Marina Circuit after a year of thrilling racing, dramatic incidents and a new World Champion being crow…"
+    },
+    {
+      "title": "What tyres will the teams have for the Abu Dhabi Grand Prix?",
+      "link": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "The final race weekend of the 2026 season comes from the Yas Marina Circuit in Abu Dhabi, and tyre suppliers Pirelli have confirmed which compounds the teams and drivers will have to play with for the 23rd Grand Prix of…"
+    },
+    {
+      "title": "What is the weather forecast for the Abu Dhabi Grand Prix?",
+      "link": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Abu Dhabi is set to host the final round of a record-breaking 2026 season, but what kind of weather conditions will the drivers enjoy at the Yas Marina Circuit?"
+    },
+    {
+      "title": "How to stream the 2026 Abu Dhabi Grand Prix on F1 TV Premium",
+      "link": "https://www.formula1.com/en/latest/article/how-to-stream-the-formula-1-2026-abu-dhabi-grand-prix-on-f1-tv-premium.7LHc1zWGr0nP9nsgG3Iz97",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Here is all the information you need to follow the Abu Dhabi Grand Prix weekend live on F1 TV."
+    },
+    {
+      "title": "Slater to drive for Audi in Abu Dhabi post-season test",
+      "link": "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Audi Driver Development Programme member Freddie Slater will take part in the Abu Dhabi post-season test with the German manufacturer next week."
+    },
+    {
       "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
       "link": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "We have looked at the betting markets for Qualifying at the Yas Marina Circuit and assessed the chances of the leading contenders for pole position."
-    },
-    {
-      "title": "The 5 drivers most likely to win in Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets.5hDRHzIBhkz1oEoyKM5Jbx",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Our team look at the betting odds to find out who is most likely to win the 2026 season finale in Abu Dhabi."
-    },
-    {
-      "title": "What time is the 2026 Abu Dhabi GP and how can I watch it?",
-      "link": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Here are all the timings – along with all the additional information you need – for the 23nd Grand Prix weekend of the 2026 season from Abu Dhabi."
-    },
-    {
-      "title": "Was Antonelli’s offer to give up Qatar win for Russell genuine?",
-      "link": "https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "F1 TV analyst and former Renault F1 driver Jolyon Palmer explores whether Mercedes could have handled Russell's race differently, and whether Antonelli's radio calls represented a genuine offer."
-    },
-    {
-      "title": "5 unusual ways an F1 driver missed out on victory",
-      "link": "https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Debris underneath his car put paid to George Russell's victory hopes at the Qatar Grand Prix, but he isn't the first driver to lose out on a win through unusual circumstances."
-    },
-    {
-      "title": "Who impressed our Power Rankings judges in Qatar?",
-      "link": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-qatar-grand-prix.euUJIu3n1810LRSSasEhp",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Find out who featured at the top of the Power Rankings table after the Qatar Grand Prix weekend."
-    },
-    {
-      "title": "How Mercedes mastered the extreme variety of track conditions",
-      "link": "https://www.formula1.com/en/latest/article/tech-weekly-how-mercedes-have-mastered-the-extreme-variety-of-track-conditions.75Hr1Yzy3BqV2oWxtPDBCi",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Mark Hughes and Giorgio Piola assess how Mercedes have adapted to different track environments in recent rounds."
-    },
-    {
-      "title": "F1 drivers who won at least 10 Grands Prix in a single season",
-      "link": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Kimi Antonelli's victory last weekend in the Qatar Grand Prix was the latest success in a season where the young Italian has broken records and joined exclusive clubs."
-    },
-    {
-      "title": "Vote for 2026 Allwyn Global Community Award champion",
-      "link": "https://www.formula1.com/en/latest/article/vote-for-2026-allwyn-global-community-award-champion.yhoIAFqlQMxzm1xtC2IPL",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Formula 1 fans can now vote for the 2026 F1 Allwyn Global Community Award champion, with seven charities from across the Grand Prix calendar in contention for the honour."
-    },
-    {
-      "title": "4 Winners and 5 Losers from Qatar",
-      "link": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-qatar.4SeGaRlUY7Hm9vlTLb00rZ",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Mike Seymour selects his winners and losers from the Qatar Grand Prix at the Lusail International Circuit."
     }
   ]
 }
