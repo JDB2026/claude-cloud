@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:49:34.443Z",
+  "updatedAt": "2026-12-04T13:39:18.413Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Verstappen sets stellar first practice pace in Abu Dhabi",
+      "link": "https://www.skysports.com/f1/news/12433/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-04T10:30:00.000Z",
+      "summary": "Max Verstappen set an impressive pace to top the first practice timesheet at Formula 1's season-ending Abu Dhabi Grand Prix."
+    },
+    {
+      "title": "Abu Dhabi GP: Mercedes on back foot with Norris, Verstappen ahead LIVE!",
+      "link": "https://www.skysports.com/f1/live-blog/12433/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-04T08:30:00.000Z",
+      "summary": ""
+    },
     {
       "title": "Antonelli vows to pay for F1 drivers' dinner as Verstappen demands whole menu",
       "link": "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered",
@@ -57,13 +71,6 @@
       "summary": "As 2026 comes to a close, here's all you need to know about the 2027 Formula 1 season when Kimi Antonelli will defend his world title."
     },
     {
-      "title": "Abu Dhabi GP: Aston Martin's Alonso and Stroll to both miss first practice",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "'All show, no substance' - Wolff hits out at Cadillac owners amid sale rumours",
       "link": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours",
       "source": "Sky Sports F1",
@@ -71,7 +78,7 @@
       "summary": "Mercedes chief Toto Wolff has hit out at the owners of Formula 1 rivals Cadillac amid speculation the American-owned team's majority shareholder could sell its stake just a year on from joining the grid."
     },
     {
-      "title": "Verstappen to compete in Daytona endurance race",
+      "title": "Revealed: Who paid for the F1 drivers' dinner?",
       "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-02T15:00:00.000Z",
@@ -155,13 +162,6 @@
       "summary": "Kimi Antonelli offered to hand over his win to George Russell, although Mercedes advised against it due to Russell's time deficit."
     },
     {
-      "title": "How Russell lost Qatar lead as team struggled to remove debris",
-      "link": "https://www.skysports.com/watch/video/13618064/qatar-gp-george-russell-loses-lead-after-team-struggle-to-remove-debris-from-car",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-29T16:58:00.000Z",
-      "summary": "George Russell was forced to pit during the Qatar GP so the Mercedes team could remove debris stuck in his car."
-    },
-    {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
       "link": "https://www.autosport.com/super-formula/news/luke-browning-reveals-hardest-aspect-of-maiden-super-formula-season/10877643/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -218,6 +218,48 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "LIVE COVERAGE: Second practice for the Abu Dhabi Grand Prix",
+      "link": "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Live coverage of Friday's second practice session for the 2026 Abu Dhabi Grand Prix."
+    },
+    {
+      "title": "Gasly honours Prost as he reaches his 200th Grand Prix start",
+      "link": "https://www.formula1.com/en/latest/article/its-been-a-wild-journey-gasly-honours-prost-as-he-reaches-his-200th-grand-prix-start.5lj6Vspjh9A6wtqxFmC10I",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Pierre Gasly has dedicated his Abu Dhabi Grand Prix helmet to four-time World Champion Alain Prost as he prepares to celebrate his 200th Grand Prix start."
+    },
+    {
+      "title": "Verstappen tops FP1 in Abu Dhabi from Leclerc and Hamilton",
+      "link": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Max Verstappen finished fastest in Free Practice 1 ahead of the Abu Dhabi Grand Prix, the Dutchman beating Ferrari drivers Charles Leclerc and Lewis Hamilton."
+    },
+    {
+      "title": "Play Higher or Lower for your chance to win 2027 GP tickets",
+      "link": "https://www.formula1.com/en/latest/article/play-our-new-higher-or-lower-game-for-your-chance-to-win-2027-grand-prix-tickets-week10.12bw6zIktsIz5b25U7ELLS",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Guess each driver's average qualifying position for your chance to win tickets to a race of your choice in 2027."
+    },
+    {
+      "title": "AS IT HAPPENED: First practice in Abu Dhabi",
+      "link": "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-abu-dhabi-2026.5vSbqBrqEfFGFkqVPEEjh6",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Live coverage of Friday's first practice session for the 2026 Abu Dhabi Grand Prix."
+    },
+    {
+      "title": "Why P7 matters to Haas and Audi",
+      "link": "https://www.formula1.com/en/latest/article/haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi.4bVAsSTGPW2LwuaxfDZ2M0",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Just two points separate Haas and Audi heading into the Abu Dhabi season finale, with both teams determined to secure seventh in the constructors' standings."
+    },
+    {
       "title": "The state of play in F2 as title-deciding weekend awaits",
       "link": "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
       "source": "Formula 1 Official",
@@ -244,48 +286,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Ahead of the 2026 season finale in Abu Dhabi, George Russell is keen to wrap the campaign up after a challenging year for the Mercedes driver."
-    },
-    {
-      "title": "Hadjar confident of being ‘back in the mix’ in Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "After picking up damage last time out in Qatar, Isack Hadjar is hopeful for what he and Red Bull can achieve at this weekend's Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "'Everything is very clear' on Ferrari team orders – Leclerc",
-      "link": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Charles Leclerc has stated that \"everything is very clear\" regarding Ferrari's team orders between himself and team mate Lewis Hamilton ahead of the Abu Dhabi Grand Prix this weekend."
-    },
-    {
-      "title": "Abu Dhabi a 'different story compared to Qatar' – Antonelli",
-      "link": "https://www.formula1.com/en/latest/article/different-story-compared-to-qatar-antonelli-downplays-mercedes-pace-advantage-in-abu-dhabi.1kRF1x8Dzsabq1qP3mxUMp",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "World Champion Kimi Antonelli believes that this weekend's Abu Dhabi Grand Prix will be \"a very different story compared to what we had in Qatar\" after Mercedes dominated a week ago."
-    },
-    {
-      "title": "Norris explains why 2026 feels like his ‘best year in F1’",
-      "link": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Lando Norris will embark on his last race with the number 1 on his car for the time being in Abu Dhabi, but the McLaren driver feels positive about the level he has personally performed at in 2026."
-    },
-    {
-      "title": "'Hope we can be more in the fight' in Abu Dhabi – Verstappen",
-      "link": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Max Verstappen is hopeful that he and Red Bull \"can be more in the fight\" for victory during the season finale at the Abu Dhabi Grand Prix this weekend."
-    },
-    {
-      "title": "Hamilton explains Ferrari stance on team orders after Qatar",
-      "link": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Lewis Hamilton has reflected back on Ferrari's use of team orders for himself and Charles Leclerc last time out in Qatar – and whether he expects this to become a regular occurrence going forward."
     }
   ]
 }
