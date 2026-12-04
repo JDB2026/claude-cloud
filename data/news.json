@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:39:18.413Z",
+  "updatedAt": "2026-12-04T21:51:26.794Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -22,6 +22,34 @@
   ],
   "items": [
     {
+      "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
+      "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-04T15:30:00.000Z",
+      "summary": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action."
+    },
+    {
+      "title": "Abu Dhabi Grand Prix: Practice highlights",
+      "link": "https://www.skysports.com/watch/video/13619966/abu-dhabi-grand-prix-practice-highlights",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-04T14:14:00.000Z",
+      "summary": "Highlights from Friday's practice sessions at the Abu Dhabi Grand Prix."
+    },
+    {
+      "title": "Norris edges Verstappen in Abu Dhabi practice as McLaren-Red Bull battle hots up",
+      "link": "https://www.skysports.com/f1/news/12433/13619831/abu-dhabi-gp-lando-norris-tops-max-verstappen-in-practice-two-as-mclaren-red-bull-battle-for-third-in-constructors-championship-hots-up",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "summary": "Lando Norris edged Max Verstappen in Abu Dhabi Grand Prix second practice to give McLaren an early edge over Red Bull in the battle for third in the Constructors' Championship at the final round of the season."
+    },
+    {
+      "title": "Mercedes mystified by lack of pace after upgrades experiment",
+      "link": "https://www.skysports.com/f1/news/12433/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "summary": "George Russell suspects Mercedes may not be in the fight for pole position at the Abu Dhabi Grand Prix just a week on from their dominant showing in Qatar."
+    },
+    {
       "title": "Verstappen sets stellar first practice pace in Abu Dhabi",
       "link": "https://www.skysports.com/f1/news/12433/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
       "source": "Sky Sports F1",
@@ -29,7 +57,7 @@
       "summary": "Max Verstappen set an impressive pace to top the first practice timesheet at Formula 1's season-ending Abu Dhabi Grand Prix."
     },
     {
-      "title": "Abu Dhabi GP: Mercedes on back foot with Norris, Verstappen ahead LIVE!",
+      "title": "Abu Dhabi GP: Stroll thumping steering wheel led to Piastri near-miss",
       "link": "https://www.skysports.com/f1/live-blog/12433/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-04T08:30:00.000Z",
@@ -78,7 +106,7 @@
       "summary": "Mercedes chief Toto Wolff has hit out at the owners of Formula 1 rivals Cadillac amid speculation the American-owned team's majority shareholder could sell its stake just a year on from joining the grid."
     },
     {
-      "title": "Revealed: Who paid for the F1 drivers' dinner?",
+      "title": "Hamilton reflects on 'really fun' F1 drivers' dinner",
       "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-02T15:00:00.000Z",
@@ -132,34 +160,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-11-29T21:15:00.000Z",
       "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win."
-    },
-    {
-      "title": "'Why risk it?' - Hamilton defends Ferrari call to hold position",
-      "link": "https://www.skysports.com/f1/news/12433/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-29T21:00:00.000Z",
-      "summary": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents after Charles Leclerc finished on his tail for sixth place."
-    },
-    {
-      "title": "Qatar Grand Prix: Race highlights",
-      "link": "https://www.skysports.com/watch/video/13618087/qatar-grand-prix-race-highlights",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-29T17:43:00.000Z",
-      "summary": "Highlights from the 2026 Qatar Grand Prix."
-    },
-    {
-      "title": "Antonelli wins Qatar GP after damage scuppers Russell",
-      "link": "https://www.skysports.com/f1/news/12433/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-29T17:40:00.000Z",
-      "summary": "World champion Kimi Antonelli claimed a fortuitous victory over George Russell in the Qatar Grand Prix after damage from debris slowed his Mercedes team-mate's car."
-    },
-    {
-      "title": "Antonelli offers to give Russell win",
-      "link": "https://www.skysports.com/watch/video/13618082/qatar-gp-kimi-antonelli-offers-to-give-win-to-george-russell-in-wholesome-gesture",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-29T17:32:00.000Z",
-      "summary": "Kimi Antonelli offered to hand over his win to George Russell, although Mercedes advised against it due to Russell's time deficit."
     },
     {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
@@ -218,74 +218,74 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
-      "title": "LIVE COVERAGE: Second practice for the Abu Dhabi Grand Prix",
-      "link": "https://www.formula1.com/en/latest/article/live-coverage-second-practice-in-abu-dhabi-2026.1L8ctJI3T6pt8aQeASSkZL",
+      "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
+      "link": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Live coverage of Friday's second practice session for the 2026 Abu Dhabi Grand Prix."
+      "summary": "Our expert betting writers share their top picks for Qualifying at the Yas Marina Circuit."
     },
     {
-      "title": "Gasly honours Prost as he reaches his 200th Grand Prix start",
-      "link": "https://www.formula1.com/en/latest/article/its-been-a-wild-journey-gasly-honours-prost-as-he-reaches-his-200th-grand-prix-start.5lj6Vspjh9A6wtqxFmC10I",
+      "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
+      "link": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Pierre Gasly has dedicated his Abu Dhabi Grand Prix helmet to four-time World Champion Alain Prost as he prepares to celebrate his 200th Grand Prix start."
+      "summary": "Team Principal Alan Permane has shared details about the problems Racing Bulls endured throughout FP1 and FP2 in Abu Dhabi."
     },
     {
-      "title": "Verstappen tops FP1 in Abu Dhabi from Leclerc and Hamilton",
-      "link": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl",
+      "title": "What the teams said – Friday in Abu Dhabi",
+      "link": "https://www.formula1.com/en/latest/article/what-the-teams-said-friday-in-abu-dhabi-2026.3EdrjRE3VUBzfMz7XoLzsR",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Max Verstappen finished fastest in Free Practice 1 ahead of the Abu Dhabi Grand Prix, the Dutchman beating Ferrari drivers Charles Leclerc and Lewis Hamilton."
+      "summary": "The drivers and teams report back on all the action from the final Friday of the season at the Yas Marina Circuit, ahead of the Abu Dhabi Grand Prix."
     },
     {
-      "title": "Play Higher or Lower for your chance to win 2027 GP tickets",
-      "link": "https://www.formula1.com/en/latest/article/play-our-new-higher-or-lower-game-for-your-chance-to-win-2027-grand-prix-tickets-week10.12bw6zIktsIz5b25U7ELLS",
+      "title": "Are we set for a McLaren vs Red Bull shootout in Abu Dhabi?",
+      "link": "https://www.formula1.com/en/latest/article/are-we-set-for-a-mclaren-vs-red-bull-shootout-in-abu-dhabi.1rrRJdgboEw0URChQSjjRt",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Guess each driver's average qualifying position for your chance to win tickets to a race of your choice in 2027."
+      "summary": "F1.com takes a closer look at the data after Friday's track action at the Abu Dhabi Grand Prix."
     },
     {
-      "title": "AS IT HAPPENED: First practice in Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/live-coverage-first-practice-in-abu-dhabi-2026.5vSbqBrqEfFGFkqVPEEjh6",
+      "title": "Hamilton reflects on difficult day for Ferrari in Abu Dhabi",
+      "link": "https://www.formula1.com/en/latest/article/weve-got-some-more-performance-to-find-hamilton-reflects-on-difficult-friday-for-ferrari-in-abu-dhabi.2rYF4nC2MEQtP5sHjT1N3o",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Live coverage of Friday's first practice session for the 2026 Abu Dhabi Grand Prix."
+      "summary": "Lewis Hamilton reflected on a difficult Friday for Ferrari in Abu Dhabi as the team looks to find more performance ahead of Saturday’s Qualifying."
     },
     {
-      "title": "Why P7 matters to Haas and Audi",
-      "link": "https://www.formula1.com/en/latest/article/haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi.4bVAsSTGPW2LwuaxfDZ2M0",
+      "title": "McLaren's pace 'surprised me' in Abu Dhabi practice – Hadjar",
+      "link": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Just two points separate Haas and Audi heading into the Abu Dhabi season finale, with both teams determined to secure seventh in the constructors' standings."
+      "summary": "Isack Hadjar admits that McLaren's pace during Friday practice ahead of the Abu Dhabi Grand Prix \"surprised me\", as Red Bull look to beat their rivals to third in the Constructors' Championship."
     },
     {
-      "title": "The state of play in F2 as title-deciding weekend awaits",
-      "link": "https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU",
+      "title": "Piastri upbeat as McLaren eye Abu Dhabi pole",
+      "link": "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Find out all you need to know about the close battle between Alexander Dunne and Nikola Tsolov for the Formula 2 crown."
+      "summary": "Oscar Piastri was encouraged by McLaren’s pace in Abu Dhabi as Lando Norris topped FP2, with the team hopeful of challenging for pole position."
     },
     {
-      "title": "Inside the F1 drivers' end-of-season dinner",
-      "link": "https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk",
+      "title": "How Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
+      "link": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "From seating plans to who gets the bill, take a deep dive into why this annual tradition started and what the Formula 1 drivers discuss round the table."
+      "summary": "Mercedes were significantly off the pace set by McLaren and Red Bull during practice in Abu Dhabi, leading George Russell to admit that they had anticipated the lack of performance."
     },
     {
-      "title": "All the stories that got the Abu Dhabi paddock talking",
-      "link": "https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D",
+      "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2",
+      "link": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Formula 1 drivers and teams regrouped at the Yas Marina Circuit on Thursday ahead of this weekend’s Abu Dhabi Grand Prix – the 23rd and final stop on the 2026 calendar. As always, there was plenty to talk about..."
+      "summary": "McLaren's Lando Norris returned to the top of the times in the second hour of practice at the Abu Dhabi Grand Prix."
     },
     {
-      "title": "Russell ‘can’t wait for this year to be over’",
-      "link": "https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj",
+      "title": "Wolff explains key lessons learned in managing drivers",
+      "link": "https://www.formula1.com/en/latest/article/i-love-ego-if-its-channelled-in-the-right-way-wolff-explains-key-lessons-learned-in-managing-drivers.1Oufo5tQF6MyV1tnsDveFv",
       "source": "Formula 1 Official",
       "publishedAt": null,
-      "summary": "Ahead of the 2026 season finale in Abu Dhabi, George Russell is keen to wrap the campaign up after a challenging year for the Mercedes driver."
+      "summary": "Having gained experience of managing two competitive drivers within a team, Mercedes Team Principal Toto Wolff has shared his reflections on how to deal with such a situation."
     }
   ]
 }
