@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:25:58.956Z",
+  "updatedAt": "2026-12-05T12:29:29.214Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -9,9 +9,9 @@
     },
     {
       "name": "Sky Sports F1",
-      "ok": true,
-      "count": 20,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "Invalid time value"
     },
     {
       "name": "Autosport Single-Seaters",
@@ -21,146 +21,6 @@
     }
   ],
   "items": [
-    {
-      "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
-      "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-04T15:30:00.000Z",
-      "summary": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action."
-    },
-    {
-      "title": "Abu Dhabi Grand Prix: Practice highlights",
-      "link": "https://www.skysports.com/watch/video/13619966/abu-dhabi-grand-prix-practice-highlights",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-04T14:14:00.000Z",
-      "summary": "Highlights from Friday's practice sessions at the Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Norris edges Verstappen in Abu Dhabi practice as McLaren-Red Bull battle hots up",
-      "link": "https://www.skysports.com/f1/news/12433/13619831/abu-dhabi-gp-lando-norris-tops-max-verstappen-in-practice-two-as-mclaren-red-bull-battle-for-third-in-constructors-championship-hots-up",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-04T14:00:00.000Z",
-      "summary": "Lando Norris edged Max Verstappen in Abu Dhabi Grand Prix second practice to give McLaren an early edge over Red Bull in the battle for third in the Constructors' Championship at the final round of the season."
-    },
-    {
-      "title": "Mercedes mystified by lack of pace after upgrades experiment",
-      "link": "https://www.skysports.com/f1/news/12433/13619832/george-russell-fears-mercedes-not-in-abu-dhabi-gp-pole-fight-with-mclaren-red-bull-and-left-looking-for-answers-after-practice",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-04T14:00:00.000Z",
-      "summary": "George Russell suspects Mercedes may not be in the fight for pole position at the Abu Dhabi Grand Prix just a week on from their dominant showing in Qatar."
-    },
-    {
-      "title": "Verstappen sets stellar first practice pace in Abu Dhabi",
-      "link": "https://www.skysports.com/f1/news/12433/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-04T10:30:00.000Z",
-      "summary": "Max Verstappen set an impressive pace to top the first practice timesheet at Formula 1's season-ending Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Abu Dhabi GP: Stroll thumping steering wheel led to Piastri near-miss",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13619456/f1-abu-dhabi-gp-live-friday-practice-updates-results-stream-highlights-from-final-2026-formula-1-race-weekend-at-yas-marina-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-04T08:30:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Antonelli vows to pay for F1 drivers' dinner as Verstappen demands whole menu",
-      "link": "https://www.skysports.com/f1/news/12433/13619454/f1-drivers-dinner-kimi-antonelli-vows-to-pick-up-2026-meal-tab-as-max-verstappen-jokingly-demands-whole-menu-is-ordered",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "summary": "Formula 1 world champion Kimi Antonelli vowed to pick up the bill when the sport’s drivers came together for their annual end-of-season dinner ahead of this weekend’s Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "'I'm going to miss him' - Verstappen confirms final race with long-time engineer",
-      "link": "https://www.skysports.com/f1/news/12433/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T13:15:00.000Z",
-      "summary": "Max Verstappen says he will miss his race engineer Gianpiero Lambiase as the pair work together for a final time at this weekend's Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Hamilton reveals he presented 'plan' to Ferrari over Leclerc rules",
-      "link": "https://www.skysports.com/f1/news/12433/13619451/lewis-hamilton-reveals-he-presented-plan-to-ferrari-over-racing-rules-with-charles-leclerc-after-italian-gp-clash",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T12:58:00.000Z",
-      "summary": "Lewis Hamilton has revealed he \"presented a plan\" to Ferrari over rules of racing engagement with team-mate Charles Leclerc in wake of their clash at September's Italian Grand Prix."
-    },
-    {
-      "title": "Hamilton issues powerful plea following recent visit to Rafah border crossing",
-      "link": "https://www.skysports.com/watch/video/13619585/lewis-hamilton-issues-powerful-plea-following-recent-visit-to-rafah-border-crossing",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T12:46:00.000Z",
-      "summary": "Lewis Hamilton issued a powerful plea to the world following his recent visit to the Rafah border crossing in Egypt."
-    },
-    {
-      "title": "F1 2027: Calendar, line-ups, regulation changes, how to watch on Sky Sports",
-      "link": "https://www.skysports.com/f1/news/12433/13618431/f1-2027-calendar-race-schedule-highlights-results-sprint-venues-driver-line-ups-regulation-changes-live-sky-sports-coverage",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T09:50:00.000Z",
-      "summary": "As 2026 comes to a close, here's all you need to know about the 2027 Formula 1 season when Kimi Antonelli will defend his world title."
-    },
-    {
-      "title": "'All show, no substance' - Wolff hits out at Cadillac owners amid sale rumours",
-      "link": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-02T15:30:00.000Z",
-      "summary": "Mercedes chief Toto Wolff has hit out at the owners of Formula 1 rivals Cadillac amid speculation the American-owned team's majority shareholder could sell its stake just a year on from joining the grid."
-    },
-    {
-      "title": "Hamilton reflects on 'really fun' F1 drivers' dinner",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Red Bull vs McLaren 'showdown' worth millions and 2027 momentum",
-      "link": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-02T06:00:00.000Z",
-      "summary": "Formula 1's two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Ab…"
-    },
-    {
-      "title": "The F1 Show: Antonelli's Russell offer & have Ferrari set new ground rules?",
-      "link": "https://www.skysports.com/f1/news/12822277/the-f1-show-podcast-sky-sports",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-01T16:36:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Hamilton reveals Ferrari power deficit to rivals",
-      "link": "https://www.skysports.com/f1/news/12433/13618363/lewis-hamilton-reveals-extent-of-ferrari-power-deficit-to-mercedes-and-red-bull-ahead-of-abu-dhabi-grand-prix",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-01T06:00:00.000Z",
-      "summary": "Lewis Hamilton has revealed Ferrari face a deficit of 40 brake horsepower compared to Mercedes and Red Bull going into 2027."
-    },
-    {
-      "title": "'On another planet' - Was stunning Mercedes pace in Qatar a one-off?",
-      "link": "https://www.skysports.com/f1/news/12433/13618327/qatar-grand-prix-was-mercedes-dominance-a-one-off-or-have-silver-arrows-reset-the-threshold-ahead-of-2027-season",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-30T14:45:00.000Z",
-      "summary": "Kimi Antonelli won the Qatar Grand Prix by over half a minute as Mercedes produced an utterly dominant weekend at the Lusail International Circuit."
-    },
-    {
-      "title": "Abu Dhabi GP: UK schedule and how to watch on Sky Sports",
-      "link": "https://www.skysports.com/f1/news/12433/13617188/abu-dhabi-gp-2026-dates-schedule-weather-uk-start-time-and-how-to-watch-or-stream-f1-race-live-on-sky-sports",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-30T11:00:00.000Z",
-      "summary": "The 2026 season comes to a close at the Yas Marina Circuit this weekend with the Abu Dhabi Grand Prix serving as your final fix of Formula 1 racing action until March."
-    },
-    {
-      "title": "Brundle's verdict on Mercedes dominance, 'hampered' Russell and struggling Ferraris",
-      "link": "https://www.skysports.com/f1/news/12433/13618293/qatar-grand-prix-martin-brundles-verdict-on-mercedes-dominance-george-russell-damage-and-struggle-for-ferraris",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-30T10:40:00.000Z",
-      "summary": "It felt business as usual for the Qatar Grand Prix a race many of us suspected would not happen."
-    },
-    {
-      "title": "Russell: I didn't want to be 'gifted' Qatar GP win from Antonelli",
-      "link": "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-11-29T21:15:00.000Z",
-      "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win."
-    },
     {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
       "link": "https://www.autosport.com/super-formula/news/luke-browning-reveals-hardest-aspect-of-maiden-super-formula-season/10877643/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
@@ -218,6 +78,27 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
+      "link": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Lando Norris finished fastest in Free Practice 3 ahead of the Abu Dhabi Grand Prix, the McLaren driver beating George Russell and team mate Oscar Piastri."
+    },
+    {
+      "title": "AS IT HAPPENED: Final practice for the Abu Dhabi Grand Prix",
+      "link": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Live coverage of Saturday's third practice session for the 2026 Abu Dhabi Grand Prix."
+    },
+    {
+      "title": "Why Vasseur won't change Ferrari's approach",
+      "link": "https://www.formula1.com/en/latest/article/vasseur-insists-ferrari-wont-change-approach-despite-missing-out-on-2026-title.3YZOX5KvS4zIHzBnopmZl4",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Fred Vasseur believes Ferrari are on the right path despite missing out on the 2026 constructors' title, with the team focused on continued improvement."
+    },
+    {
       "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
       "link": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
       "source": "Formula 1 Official",
@@ -265,27 +146,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Oscar Piastri was encouraged by McLaren’s pace in Abu Dhabi as Lando Norris topped FP2, with the team hopeful of challenging for pole position."
-    },
-    {
-      "title": "How Mercedes knew Abu Dhabi would be ‘a bit of a challenge’",
-      "link": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Mercedes were significantly off the pace set by McLaren and Red Bull during practice in Abu Dhabi, leading George Russell to admit that they had anticipated the lack of performance."
-    },
-    {
-      "title": "Norris beats Verstappen to top spot in Abu Dhabi FP2",
-      "link": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "McLaren's Lando Norris returned to the top of the times in the second hour of practice at the Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Wolff explains key lessons learned in managing drivers",
-      "link": "https://www.formula1.com/en/latest/article/i-love-ego-if-its-channelled-in-the-right-way-wolff-explains-key-lessons-learned-in-managing-drivers.1Oufo5tQF6MyV1tnsDveFv",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Having gained experience of managing two competitive drivers within a team, Mercedes Team Principal Toto Wolff has shared his reflections on how to deal with such a situation."
     }
   ]
 }
