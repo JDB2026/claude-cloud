@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:08:25.042Z",
+  "updatedAt": "2026-12-06T10:43:49.468Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Dunne wins F2 title after Tsolov taken out of decider",
+      "link": "https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-06T10:01:05.000Z",
+      "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
+    },
     {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
       "link": "https://www.autosport.com/super-formula/news/luke-browning-reveals-hardest-aspect-of-maiden-super-formula-season/10877643/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
@@ -78,6 +85,20 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "Formula 1 to race in Abu Dhabi through 2040",
+      "link": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Formula 1 has announced it will continue to race in Abu Dhabi through to 2040 inclusive."
+    },
+    {
+      "title": "McLaren share latest on how Lambiase will fit into team",
+      "link": "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "McLaren have provided an update on Gianpiero Lambiase’s impending arrival from Red Bull, revealing that there is “a plan amongst us” for his transition, while dismissing “fake news” swirling around in the media."
+    },
+    {
       "title": "Our final Abu Dhabi Grand Prix betting predictions",
       "link": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
       "source": "Formula 1 Official",
@@ -132,20 +153,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Lewis Hamilton and Charles Leclerc had vastly different experiences of Qualifying in Abu Dhabi as they took P6 and P8 respectively."
-    },
-    {
-      "title": "McLaren 'just not quick enough' in Abu Dhabi – Norris",
-      "link": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Lando Norris believes that McLaren were \"just not quick enough\" in Qualifying ahead of the Abu Dhabi Grand Prix, as he and team mate Oscar Piastri are set to start from outside the front two rows."
-    },
-    {
-      "title": "Hadjar 'was on fire' to grab pole in Abu Dhabi – Verstappen",
-      "link": "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Max Verstappen admits that Red Bull team mate Isack Hadjar \"was on fire in Qualifying\", as the Frenchman claimed his maiden pole position ahead of the Abu Dhabi Grand Prix."
     }
   ]
 }
