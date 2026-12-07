@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:25:26.842Z",
+  "updatedAt": "2026-12-07T10:22:30.544Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -9,9 +9,9 @@
     },
     {
       "name": "Sky Sports F1",
-      "ok": true,
-      "count": 20,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "Invalid time value"
     },
     {
       "name": "Autosport Single-Seaters",
@@ -22,60 +22,11 @@
   ],
   "items": [
     {
-      "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
-      "link": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T17:50:00.000Z",
-      "summary": "McLaren have lost third place in the 2026 Constructors' Championship to Red Bull after Lando Norris received a post-race penalty at the Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
-      "link": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T17:30:00.000Z",
-      "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter."
-    },
-    {
-      "title": "Verstappen reveals final-lap tears having promised family win after uncle's death",
-      "link": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T16:40:00.000Z",
-      "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death."
-    },
-    {
-      "title": "Why Norris received penalty which cost McLaren third in constructors' standings",
-      "link": "https://www.skysports.com/watch/video/13620812/abu-dhabi-gp-nine-million-dollar-question-why-lando-norris-is-under-costly-investigation",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T15:06:00.000Z",
-      "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship."
-    },
-    {
-      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
-      "link": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "summary": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri."
-    },
-    {
-      "title": "Abu Dhabi Grand Prix - Race highlights",
-      "link": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T14:49:00.000Z",
-      "summary": "Highlights from the 2026 Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "How post-Abu Dhabi GP drama unfolded as Norris penalty costs McLaren third in championship",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T11:25:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Ireland's Dunne wins F2 title as Tsolov crashes out at start",
-      "link": "https://www.skysports.com/f1/news/12433/13620690/irish-driver-alex-dunne-wins-formula-2-championship-after-rival-nikola-tsolov-crashes-out-of-season-finale-in-abu-dhabi",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T10:30:00.000Z",
-      "summary": "Ireland's Alex Dunne was crowned Formula 2 champion after title rival Nikola Tsolov crashed out on the opening lap of the season-ending race in Abu Dhabi."
+      "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
+      "link": "https://www.autosport.com/super-formula/news/iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881158/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-07T04:14:57.000Z",
+      "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…"
     },
     {
       "title": "Dunne wins F2 title after Tsolov taken out of decider",
@@ -83,90 +34,6 @@
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-06T10:01:05.000Z",
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
-    },
-    {
-      "title": "F1 extends Abu Dhabi GP contract to 2040",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T10:00:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Will Hadjar convert surprise Abu Dhabi pole into maiden F1 victory?",
-      "link": "https://www.skysports.com/f1/news/12433/13620182/abu-dhabi-gp-will-isack-hadjar-convert-pole-position-into-maiden-formula-1-victory-at-yas-marina-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T17:43:00.000Z",
-      "summary": "Isack Hadjar is hoping for a \"fun, clean fight\" as he starts on pole position in Formula 1 for the first time at the season-ending Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "'I was in tune with the car' - Hadjar analyses maiden pole lap on SkyPad",
-      "link": "https://www.skysports.com/watch/video/13620371/abu-dhabi-gp-isack-hadjar-analyses-his-maiden-pole-lap-in-abu-dhabi",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T16:18:00.000Z",
-      "summary": "Isack Hadjar was at the SkyPad to analyse his maiden pole at the Abu Dhabi GP."
-    },
-    {
-      "title": "Hamilton 'elated' for new polesitter Hadjar",
-      "link": "https://www.skysports.com/f1/news/12433/13620180/lewis-hamilton-hails-isack-hadjar-over-red-bull-drivers-maiden-f1-pole-position-at-abu-dhabi-grand-prix",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "summary": "Lewis Hamilton said he was \"elated\" for Isack Hadjar after the Red Bull driver claimed his maiden F1 pole position at the Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Abu Dhabi Grand Prix - Qualifying Highlights",
-      "link": "https://www.skysports.com/watch/video/13620335/abu-dhabi-grand-prix-qualifying-highlights",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T15:24:00.000Z",
-      "summary": "Highlights from qualifying for the 2026 Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Hadjar claims maiden F1 pole at Abu Dhabi GP",
-      "link": "https://www.skysports.com/f1/news/12433/13620179/abu-dhabi-gp-qualifying-isack-hadjar-claims-maiden-f1-pole-after-outpacing-red-bull-team-mate-max-verstappen-at-season-finale",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T15:10:00.000Z",
-      "summary": "Isack Hadjar claimed the first pole position of his Formula 1 career after outperforming his Red Bull team-mate Max Verstappen in Abu Dhabi Grand Prix qualifying."
-    },
-    {
-      "title": "Ireland's Dunne bids to clinch F2 championship on Sunday",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T13:10:00.000Z",
-      "summary": ""
-    },
-    {
-      "title": "Norris fastest again for McLaren from Russell with Verstappen frustrated",
-      "link": "https://www.skysports.com/f1/news/12433/13620178/abu-dhabi-gp-lando-norris-stays-fastest-in-final-practice-but-mercedes-back-in-mix-despite-george-russell-spin",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T11:30:00.000Z",
-      "summary": "Lando Norris gave McLaren a further boost on a weekend they are attempting to beat Red Bull to third place in the Constructors' Championship by setting the pace in third practice ahead of the final qualifying session of…"
-    },
-    {
-      "title": "Russell nearly hits Cadillac with big spin",
-      "link": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T11:07:00.000Z",
-      "summary": "George Russell takes a big spin during final practice at the Abu Dhabi GP."
-    },
-    {
-      "title": "Audi Flying Lap: Abu Dhabi",
-      "link": "https://www.skysports.com/watch/video/13620081/audi-flying-lap-abu-dhabi",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "summary": "Powered by Audi: Karun Chandhok takes us round the sensational Abu Dhabi track in a high-performance Audi, combining real laps with advanced sim data to break down racing lines, braking points and elite-level performanc…"
-    },
-    {
-      "title": "Vasseur will not 'copy and paste' Hamilton's Ferrari suggestions into action",
-      "link": "https://www.skysports.com/f1/news/12433/13619833/lewis-hamilton-ferrari-boss-fred-vasseur-says-he-will-not-copy-and-paste-seven-time-world-champions-suggestions-for-team-into-action",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-04T15:30:00.000Z",
-      "summary": "Ferrari boss Frederic Vasseur says he will not \"copy and paste\" Lewis Hamilton's suggestions for the running of the team into action."
-    },
-    {
-      "title": "F1 2027: Calendar, line-ups, regulation changes, how to watch on Sky Sports",
-      "link": "https://www.skysports.com/f1/news/12433/13618431/f1-2027-calendar-race-schedule-highlights-results-sprint-venues-driver-line-ups-regulation-changes-live-sky-sports-coverage",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T09:50:00.000Z",
-      "summary": "As 2026 comes to a close, here's all you need to know about the 2027 Formula 1 season when Kimi Antonelli will defend his world title."
     },
     {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
@@ -225,6 +92,20 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "Vasseur reflects on Ferrari's 2026 campaign after Abu Dhabi",
+      "link": "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Ferrari boss Fred Vasseur claims that \"it would be a huge mistake as a team to be focused on what's happened in Abu Dhabi\", after a difficult end to the 2026 season with drivers Lewis Hamilton and Charles Leclerc."
+    },
+    {
+      "title": "Did McLaren throw away a shot at victory in Abu Dhabi?",
+      "link": "https://www.formula1.com/en/latest/article/did-mclaren-throw-away-a-shot-at-victory-in-abu-dhabi.6ib7FaqaHJUvQpmab96U0C",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Michael Lamonato dissects how McLaren went from a confident 1-2 lead to an agonising loss at the Abu Dhabi Grand Prix."
+    },
+    {
       "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
       "link": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
       "source": "Formula 1 Official",
@@ -279,20 +160,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale."
-    },
-    {
-      "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Charles Leclerc has shared why he was willing to let Lewis Hamilton pass him for P6 during the Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
-      "link": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory."
     }
   ]
 }
