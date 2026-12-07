@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:05:52.641Z",
+  "updatedAt": "2026-12-07T01:25:27.217Z",
   "season": "2026",
   "round": 23,
   "raceName": "Abu Dhabi Grand Prix",
@@ -43,17 +43,6 @@
     },
     {
       "position": 4,
-      "driver": "Lando Norris",
-      "code": "NOR",
-      "team": "McLaren",
-      "grid": 7,
-      "laps": 58,
-      "status": "Finished",
-      "time": "+8.790",
-      "points": 12
-    },
-    {
-      "position": 5,
       "driver": "George Russell",
       "code": "RUS",
       "team": "Mercedes",
@@ -61,6 +50,17 @@
       "laps": 58,
       "status": "Finished",
       "time": "+9.533",
+      "points": 12
+    },
+    {
+      "position": 5,
+      "driver": "Lando Norris",
+      "code": "NOR",
+      "team": "McLaren",
+      "grid": 7,
+      "laps": 58,
+      "status": "Finished",
+      "time": "+13.790",
       "points": 10
     },
     {
