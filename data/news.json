@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:46:39.276Z",
+  "updatedAt": "2026-12-08T22:15:08.787Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -9,9 +9,9 @@
     },
     {
       "name": "Sky Sports F1",
-      "ok": false,
-      "count": 0,
-      "error": "Invalid time value"
+      "ok": true,
+      "count": 20,
+      "error": null
     },
     {
       "name": "Autosport Single-Seaters",
@@ -22,11 +22,95 @@
   ],
   "items": [
     {
+      "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
+      "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T20:11:00.000Z",
+      "summary": "McLaren have confirmed they have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red …"
+    },
+    {
+      "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
+      "link": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T18:10:00.000Z",
+      "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\"."
+    },
+    {
+      "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
+      "link": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T15:15:00.000Z",
+      "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues."
+    },
+    {
+      "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
+      "link": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T13:00:00.000Z",
+      "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year."
+    },
+    {
+      "title": "Hakkinen to make F1 Academy debut in 2027",
+      "link": "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T10:30:00.000Z",
+      "summary": ""
+    },
+    {
       "title": "Super Formula champion becomes latest Toyota star to make F2 switch",
       "link": "https://www.autosport.com/formula2/news/super-formula-champion-makes-formula-2-switch/10881432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-08T09:15:12.000Z",
       "summary": "Toyota factory driver and Super Formula champion Sho Tsuboi will make the switch to Formula 2 next season with Prema Racing. Autosport revealed earlier this year that Tsuboi, who won the 2024 Super Formula title, was be…"
+    },
+    {
+      "title": "Brown: Cadillac owners should put some money back into F1 if they sell",
+      "link": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T06:00:00.000Z",
+      "summary": "McLaren chief Zak Brown says the majority shareholders of rival Formula 1 team Cadillac should return some money to the sport in the event they sell their stake for a sizeable profit."
+    },
+    {
+      "title": "All 11 F1 teams join forces for major London Marathon entry",
+      "link": "https://www.skysports.com/f1/news/12433/13621257/london-marathon-f1s-11-teams-joining-forces-to-all-enter-runners-in-2027-race-in-charity-fundraising-initiative",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T06:00:00.000Z",
+      "summary": "Runners from all 11 Formula 1 teams, plus F1 and the FIA, will take part in the 2027 London Marathon in April to raise money for two charities close to the sport's heart, the Grand Prix Trust and The Brain & Spine Found…"
+    },
+    {
+      "title": "Sky Sports F1's funniest moments of 2026!",
+      "link": "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-08T06:00:00.000Z",
+      "summary": "Watch Sky Sports F1's funniest moments of 2026!"
+    },
+    {
+      "title": "Final F1 2026 team-mate head-to-heads scores",
+      "link": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-07T17:47:00.000Z",
+      "summary": "The 2026 Formula 1 head-to-heads with all of the final Qualifying, Sprint and Grand Prix scores from each of the 11 teams."
+    },
+    {
+      "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
+      "link": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-07T15:40:00.000Z",
+      "summary": "The Abu Dhabi Grand Prix was an excellent way to polish off the 2026 season. Once again, an excellent job was done all round in making the event happen at all given recent troubles in that region, and frankly the whole …"
+    },
+    {
+      "title": "'Not touching this car again!' - Verstappen skipping post-season test",
+      "link": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-07T12:35:00.000Z",
+      "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\"."
+    },
+    {
+      "title": "McLaren weighing up possible penalty challenge",
+      "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-07T11:37:00.000Z",
+      "summary": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to R…"
     },
     {
       "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
@@ -36,11 +120,67 @@
       "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…"
     },
     {
+      "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
+      "link": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-06T17:50:00.000Z",
+      "summary": "McLaren have lost third place in the 2026 Constructors' Championship to Red Bull after Lando Norris received a post-race penalty at the Abu Dhabi Grand Prix."
+    },
+    {
+      "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
+      "link": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-06T17:30:00.000Z",
+      "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter."
+    },
+    {
+      "title": "Verstappen reveals final-lap tears having promised family win after uncle's death",
+      "link": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-06T16:40:00.000Z",
+      "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death."
+    },
+    {
+      "title": "Why Norris received penalty which cost McLaren third in constructors' standings",
+      "link": "https://www.skysports.com/watch/video/13620812/abu-dhabi-gp-nine-million-dollar-question-why-lando-norris-is-under-costly-investigation",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-06T15:06:00.000Z",
+      "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship."
+    },
+    {
+      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
+      "link": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-06T15:00:00.000Z",
+      "summary": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri."
+    },
+    {
+      "title": "Abu Dhabi Grand Prix - Race highlights",
+      "link": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-06T14:49:00.000Z",
+      "summary": "Highlights from the 2026 Abu Dhabi Grand Prix."
+    },
+    {
       "title": "Dunne wins F2 title after Tsolov taken out of decider",
       "link": "https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-06T10:01:05.000Z",
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
+    },
+    {
+      "title": "Krack leaves Aston Martin after 2026 season finale",
+      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-06T10:00:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "F1 2027: Calendar, line-ups, regulation changes, how to watch on Sky Sports",
+      "link": "https://www.skysports.com/f1/news/12433/13618431/f1-2027-calendar-race-schedule-highlights-results-sprint-venues-driver-line-ups-regulation-changes-live-sky-sports-coverage",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-03T09:50:00.000Z",
+      "summary": "As 2026 comes to a close, here's all you need to know about the 2027 Formula 1 season when Kimi Antonelli will defend his world title."
     },
     {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
@@ -99,6 +239,41 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
+      "link": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": ""
+    },
+    {
+      "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
+      "link": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But wh…"
+    },
+    {
+      "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
+      "link": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi."
+    },
+    {
+      "title": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
+      "link": "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Ella Hakkinen, daughter of two-time World Champion Mika Hakkinen, is set to join the 2027 F1 ACADEMY grid with McLaren."
+    },
+    {
+      "title": "Check out the best images from the Abu Dhabi post-season test",
+      "link": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test.01fY724VcrrZyLLXmQGfxA",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit."
+    },
+    {
       "title": "Win 'encapsulated everything we've been through' – Lambiase",
       "link": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
       "source": "Formula 1 Official",
@@ -132,41 +307,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish."
-    },
-    {
-      "title": "4 Winners and 5 Losers from Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Mike Seymour selects his winners and losers from the final race of the season, the Abu Dhabi Grand Prix at the Yas Marina Circuit."
-    },
-    {
-      "title": "'Too many issues at the end' – Audi drivers review season",
-      "link": "https://www.formula1.com/en/latest/article/too-many-issues-at-the-end-bortoleto-and-hulkenberg-review-first-season-with-audi.2tlgWuse3iiBxNGM0y2gw8",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Gabriel Bortoleto believes that there were \"too many issues at the end\" of Audi's first season in Formula 1, as the German manufacturer missed out on P7 in the Constructors' Championship."
-    },
-    {
-      "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/just-a-shame-lindblad-assesses-sad-ending-to-rookie-season-after-abu-dhabi-dnf.67XVMEP1VhxtLKsn3Vmwcq",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Arvid Lindblad suffered his fourth retirement in five races after colliding with Alpine’s Pierre Gasly during the Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Komatsu praises Haas for beating Audi to teams’ P7",
-      "link": "https://www.formula1.com/en/latest/article/no-better-way-to-finish-the-season-komatsu-praises-haas-for-beating-audi-to-teams-p7-in-abu-dhabi.7AGZnvRKqCd4jC5P3gAYX1",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Ollie Bearman finished P10 at the Abu Dhabi Grand Prix, ensuring that Haas secured P7 in the Teams' Championship over Audi."
-    },
-    {
-      "title": "Why Krack has stepped away after five years at Aston Martin",
-      "link": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Lawrence Barretto examines Mike Krack's departure from his role as Chief Trackside Officer at Aston Martin."
     }
   ]
 }
