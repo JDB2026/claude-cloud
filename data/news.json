@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:15:08.787Z",
+  "updatedAt": "2026-12-09T06:59:45.995Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
+      "link": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-09T06:00:00.000Z",
+      "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances..."
+    },
     {
       "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
       "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
@@ -153,13 +160,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-06T15:00:00.000Z",
       "summary": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri."
-    },
-    {
-      "title": "Abu Dhabi Grand Prix - Race highlights",
-      "link": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T14:49:00.000Z",
-      "summary": "Highlights from the 2026 Abu Dhabi Grand Prix."
     },
     {
       "title": "Dunne wins F2 title after Tsolov taken out of decider",
