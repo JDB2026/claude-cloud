@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:59:45.995Z",
+  "updatedAt": "2026-12-09T22:18:36.792Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -22,6 +22,20 @@
   ],
   "items": [
     {
+      "title": "'A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc",
+      "link": "https://www.skysports.com/f1/news/12433/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-09T18:21:00.000Z",
+      "summary": "Jacques Villeneuve believes Charles Leclerc has been outmanoeuvred by a resurgent Lewis Hamilton at Ferrari, as the 1997 world champion reflected on the Scuderia's season and their prospects of a stronger 2027."
+    },
+    {
+      "title": "Herta to drive fourth Team Penske entry in Indianapolis 500",
+      "link": "https://www.autosport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-09T09:26:19.000Z",
+      "summary": "Colton Herta will drive a fourth Team Penske entry in the 111th Running of the Indianapolis 500, returning to the Brickyard with one of open-wheel racing’s premier organisations. The move reshapes the 26-year-old's post…"
+    },
+    {
       "title": "F1 Driver Ratings: Who starred and who struggled in 2026?",
       "link": "https://www.skysports.com/f1/news/12433/13621461/f1-driver-ratings-kimi-antonelli-max-verstappen-lando-norris-lewis-hamilton-and-rest-of-2026-formula-1-grid-rated",
       "source": "Sky Sports F1",
@@ -29,11 +43,11 @@
       "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances..."
     },
     {
-      "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
+      "title": "Date set for McLaren's bid to overturn Norris penalty that cost them $10m",
       "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-08T20:11:00.000Z",
-      "summary": "McLaren have confirmed they have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red …"
+      "summary": "McLaren have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull."
     },
     {
       "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
@@ -155,13 +169,6 @@
       "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship."
     },
     {
-      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
-      "link": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T15:00:00.000Z",
-      "summary": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri."
-    },
-    {
       "title": "Dunne wins F2 title after Tsolov taken out of decider",
       "link": "https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -239,6 +246,34 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "The 5 drivers who could win the 2027 F1 title",
+      "link": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title."
+    },
+    {
+      "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
+      "link": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season."
+    },
+    {
+      "title": "Official race start times for 2027 F1 season confirmed",
+      "link": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Formula 1 has announced its race start times for the 2027 season."
+    },
+    {
+      "title": "Perez and Bottas reflect on Cadillac ‘journey’ in first year",
+      "link": "https://www.formula1.com/en/latest/article/its-been-a-journey-perez-and-bottas-reflect-on-first-season-for-cadillac-and-the-big-step-expected-in-2027.5WTJlgIWNkzg2h5kNFzMqf",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "At the end of Cadillac's maiden season in Formula 1, Sergio Perez and Valtteri Bottas have given their take on how the campaign unfolded."
+    },
+    {
       "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
       "link": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
       "source": "Formula 1 Official",
@@ -279,34 +314,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years toget…"
-    },
-    {
-      "title": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
-      "link": "https://www.formula1.com/en/latest/article/f1-the-show-register-interest.7eHLOETquiwVpriVfhCEP",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Be first in line for F1® The Show tickets with the F1® Unlocked presale"
-    },
-    {
-      "title": "Ticket sale date confirmed for 2027 season launch in Milan",
-      "link": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, will be available to purchase later this week."
-    },
-    {
-      "title": "All the drivers taking part in the Abu Dhabi post-season test",
-      "link": "https://www.formula1.com/en/latest/article/all-the-drivers-taking-part-in-the-2026-post-season-test-in-abu-dhabi.6UMWwkeE1G8BsX8eXEfWz1",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "The Abu Dhabi Grand Prix might have been the final race of the season, but the action is not quite over in 2026 with one testing day yet to come. Who is driving in F1's post-season Abu Dhabi test?"
-    },
-    {
-      "title": "Gasly keen to make ‘big jump forward’ with Alpine",
-      "link": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish."
     }
   ]
 }
