@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:18:36.792Z",
+  "updatedAt": "2026-12-10T10:41:16.500Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Grosjean on IndyCar exit: \"Time to leave the seat to someone else\"",
+      "link": "https://www.autosport.com/indycar/news/grosjean-reflects-on-indycar-exit/10881941/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-10T10:00:59.000Z",
+      "summary": "Romain Grosjean has called time on his IndyCar career, leaving his racing plans for 2027 unsettled as opportunities across open-wheel and endurance categories remain tight. The 40-year-old – who previously made 179 Form…"
+    },
+    {
+      "title": "Alonso reveals who he ranks alongside himself as F1's top four drivers",
+      "link": "https://www.skysports.com/f1/news/12433/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "summary": "Fernando Alonso says he still considers himself to be among the top three drivers in Formula 1 and has revealed who he considers to be his strongest rivals on the current grid."
+    },
     {
       "title": "'A lot of gaming going on' - Villeneuve sees Hamilton advantage over Leclerc",
       "link": "https://www.skysports.com/f1/news/12433/13621861/lewis-hamilton-charles-leclercs-rivalry-at-ferrari-discussed-by-jacques-villeneuve-in-verdict-on-teams-2026-season",
@@ -162,13 +176,6 @@
       "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death."
     },
     {
-      "title": "Why Norris received penalty which cost McLaren third in constructors' standings",
-      "link": "https://www.skysports.com/watch/video/13620812/abu-dhabi-gp-nine-million-dollar-question-why-lando-norris-is-under-costly-investigation",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T15:06:00.000Z",
-      "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship."
-    },
-    {
       "title": "Dunne wins F2 title after Tsolov taken out of decider",
       "link": "https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -246,6 +253,13 @@
       "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
     },
     {
+      "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
+      "link": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, read…"
+    },
+    {
       "title": "The 5 drivers who could win the 2027 F1 title",
       "link": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
       "source": "Formula 1 Official",
@@ -307,13 +321,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit."
-    },
-    {
-      "title": "Win 'encapsulated everything we've been through' – Lambiase",
-      "link": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years toget…"
     }
   ]
 }
