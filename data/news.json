@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:41:16.500Z",
+  "updatedAt": "2026-12-11T04:13:56.806Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Aston Martin sign Wheatley as new team boss in Newey reunion",
+      "link": "https://www.skysports.com/f1/news/12433/13621307/jonathan-wheatley-joining-aston-martin-as-team-principal-from-2027-reporting-to-adrian-newey",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-10T16:32:00.000Z",
+      "summary": "Aston Martin have signed Jonathan Wheatley as their new team principal from January."
+    },
+    {
+      "title": "Fresh details of future F1 engines revealed as V8 return made official",
+      "link": "https://www.skysports.com/f1/news/12433/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-10T12:35:00.000Z",
+      "summary": "The FIA has revealed fresh details of the engines that Formula 1 will run from 2030 after the return of V8s was rubber-stamped by the World Motor Sport Council."
+    },
     {
       "title": "Grosjean on IndyCar exit: \"Time to leave the seat to someone else\"",
       "link": "https://www.autosport.com/indycar/news/grosjean-reflects-on-indycar-exit/10881941/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
@@ -155,13 +169,6 @@
       "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…"
     },
     {
-      "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
-      "link": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T17:50:00.000Z",
-      "summary": "McLaren have lost third place in the 2026 Constructors' Championship to Red Bull after Lando Norris received a post-race penalty at the Abu Dhabi Grand Prix."
-    },
-    {
       "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
       "link": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
       "source": "Sky Sports F1",
@@ -181,13 +188,6 @@
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-06T10:01:05.000Z",
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
-    },
-    {
-      "title": "Krack leaves Aston Martin after 2026 season finale",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T10:00:00.000Z",
-      "summary": ""
     },
     {
       "title": "F1 2027: Calendar, line-ups, regulation changes, how to watch on Sky Sports",
@@ -246,11 +246,39 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
-      "title": "F1 2026 calendar update: Imola off the table, no plan B if Iran war escalates",
-      "link": "https://www.autosport.com/f1/news/f1-2026-calendar-update-imola-off-the-table-no-plan-b-if-iran-war-escalates/10873643/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
-      "source": "Autosport Single-Seaters",
-      "publishedAt": "2026-11-10T14:52:26.000Z",
-      "summary": "The Qatar and Abu Dhabi grands prix which will conclude Formula 1’s 2026 season are set to proceed as planned, provided there is no dramatic escalation of the Iran war. The Middle Eastern conflict, which started in late…"
+      "title": "Why Aston Martin turned to Wheatley",
+      "link": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a diff…"
+    },
+    {
+      "title": "Aston Martin announce Wheatley as new Team Principal",
+      "link": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season."
+    },
+    {
+      "title": "F1 The Show Official Watch Party. Tickets Coming Soon",
+      "link": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1 The Show Official Watch Party. Tickets Coming Soon"
+    },
+    {
+      "title": "QUIZ: Can you identify the stars of the 2026 F1 season?",
+      "link": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": ""
+    },
+    {
+      "title": "The highs and lows of Williams’ season",
+      "link": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9."
     },
     {
       "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
@@ -258,6 +286,13 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, read…"
+    },
+    {
+      "title": "F1 The Show – Tickets now on sale for 2027 season launch in Milan",
+      "link": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, are now on general sale."
     },
     {
       "title": "The 5 drivers who could win the 2027 F1 title",
@@ -279,48 +314,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Formula 1 has announced its race start times for the 2027 season."
-    },
-    {
-      "title": "Perez and Bottas reflect on Cadillac ‘journey’ in first year",
-      "link": "https://www.formula1.com/en/latest/article/its-been-a-journey-perez-and-bottas-reflect-on-first-season-for-cadillac-and-the-big-step-expected-in-2027.5WTJlgIWNkzg2h5kNFzMqf",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "At the end of Cadillac's maiden season in Formula 1, Sergio Perez and Valtteri Bottas have given their take on how the campaign unfolded."
-    },
-    {
-      "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
-      "link": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": ""
-    },
-    {
-      "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
-      "link": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But wh…"
-    },
-    {
-      "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
-      "link": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi."
-    },
-    {
-      "title": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
-      "link": "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Ella Hakkinen, daughter of two-time World Champion Mika Hakkinen, is set to join the 2027 F1 ACADEMY grid with McLaren."
-    },
-    {
-      "title": "Check out the best images from the Abu Dhabi post-season test",
-      "link": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test.01fY724VcrrZyLLXmQGfxA",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit."
     }
   ]
 }
