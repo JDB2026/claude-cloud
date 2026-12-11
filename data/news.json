@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:13:56.806Z",
+  "updatedAt": "2026-12-11T21:15:33.989Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,27 @@
     }
   ],
   "items": [
+    {
+      "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
+      "link": "https://www.autosport.com/super-formula/news/jack-doohans-confidence-rebuilt-with-second-super-formula-test-after-bruising-2025-outing/10882231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-11T13:01:41.000Z",
+      "summary": "Ex-Formula 1 driver Jack Doohan says his second time testing a Super Formula car allowed him to rebuild the confidence he lost in a bruising first experience last year. Doohan took over Kenta Yamashita’s #36 TOM’S car f…"
+    },
+    {
+      "title": "ORECA replaces Mecachrome as F2 and F3 engine supplier",
+      "link": "https://www.autosport.com/formula2/news/oreca-replaces-mecachrome-as-f2-and-f3-engine-supplier/10882332/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-11T10:55:00.000Z",
+      "summary": "Formula 1's official feeder series - Formula 2 and Formula 3 - will part ways with engine builder Mecachrome, moving to fellow French engineering firm ORECA instead. Mecachrome engines have powered both championships si…"
+    },
+    {
+      "title": "Fukuzumi tops Suzuka test as rookies sample Super Formula machinery",
+      "link": "https://www.autosport.com/super-formula/news/fukuzumi-tops-suzuka-test-as-rookies-sample-super-formula-machinery/10882127/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-11T07:12:58.000Z",
+      "summary": "Nirei Fukuzumi concluded post-season Super Formula testing at Suzuka with the fastest time overall as Honda junior Taito Kato set the best time of the rookie drivers present. Rookie Racing Toyota driver Fukuzumi posted …"
+    },
     {
       "title": "Aston Martin sign Wheatley as new team boss in Newey reunion",
       "link": "https://www.skysports.com/f1/news/12433/13621307/jonathan-wheatley-joining-aston-martin-as-team-principal-from-2027-reporting-to-adrian-newey",
@@ -71,7 +92,7 @@
       "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances..."
     },
     {
-      "title": "Date set for McLaren's bid to overturn Norris penalty that cost them $10m",
+      "title": "McLaren's bid to overturn penalty that cost team $10m heard on Friday",
       "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-08T20:11:00.000Z",
@@ -246,6 +267,34 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
+      "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
+      "link": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold."
+    },
+    {
+      "title": "Inside the operation to photograph F1’s season finale",
+      "link": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix."
+    },
+    {
+      "title": "Norris has been a great Champion – and doubtless will be again",
+      "link": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1 Hall of Fame journalist David Tremayne on how Norris has matured this year after clinching the title in 2025."
+    },
+    {
+      "title": "V8 power unit framework approved by FIA for 2030",
+      "link": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines."
+    },
+    {
       "title": "Why Aston Martin turned to Wheatley",
       "link": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
       "source": "Formula 1 Official",
@@ -286,34 +335,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, read…"
-    },
-    {
-      "title": "F1 The Show – Tickets now on sale for 2027 season launch in Milan",
-      "link": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, are now on general sale."
-    },
-    {
-      "title": "The 5 drivers who could win the 2027 F1 title",
-      "link": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "We take a look at the Red Bull, Mercedes, McLaren and Ferrari stars who are most likely to take home the 2027 World Championship title."
-    },
-    {
-      "title": "Lawson ‘didn’t like’ that contract delay was ‘dragged out’",
-      "link": "https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "In the latest episode of F1's Beyond The Grid podcast, Liam Lawson has reflected on the delay in his future being confirmed at Racing Bulls for 2027 and why he experienced such a strong 2026 season."
-    },
-    {
-      "title": "Official race start times for 2027 F1 season confirmed",
-      "link": "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Formula 1 has announced its race start times for the 2027 season."
     }
   ]
 }
