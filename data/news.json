@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:15:33.989Z",
+  "updatedAt": "2026-12-12T11:22:31.015Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "McLaren fail to overturn Norris penalty at Abu Dhabi GP",
+      "link": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-12T09:06:00.000Z",
+      "summary": "McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful."
+    },
     {
       "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
       "link": "https://www.autosport.com/super-formula/news/jack-doohans-confidence-rebuilt-with-second-super-formula-test-after-bruising-2025-outing/10882231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
@@ -155,13 +162,6 @@
       "summary": "Watch Sky Sports F1's funniest moments of 2026!"
     },
     {
-      "title": "Final F1 2026 team-mate head-to-heads scores",
-      "link": "https://www.skysports.com/f1/news/12433/13516662/f1-team-mate-2026-head-to-head-qualifying-race-sprint-latest-scores-results-from-formula-1-season",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-07T17:47:00.000Z",
-      "summary": "The 2026 Formula 1 head-to-heads with all of the final Qualifying, Sprint and Grand Prix scores from each of the 11 teams."
-    },
-    {
       "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
       "link": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
       "source": "Sky Sports F1",
@@ -267,6 +267,13 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
+      "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
+      "link": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix"
+    },
+    {
       "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
       "link": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
       "source": "Formula 1 Official",
@@ -274,7 +281,7 @@
       "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold."
     },
     {
-      "title": "Inside the operation to photograph F1’s season finale",
+      "title": "Inside the operation to photograph an F1 season finale",
       "link": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
       "source": "Formula 1 Official",
       "publishedAt": null,
@@ -328,13 +335,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9."
-    },
-    {
-      "title": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
-      "link": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "In Abu Dhabi last week, Mercedes tried out their own version of the ‘Macarena’ rear wing in FP1. It wasn’t raced and there was a never a plan to do so. Rather it was a proof-of-concept part on which to gather data, read…"
     }
   ]
 }
