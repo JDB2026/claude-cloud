@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:22:31.015Z",
+  "updatedAt": "2026-12-13T03:10:32.923Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -22,7 +22,21 @@
   ],
   "items": [
     {
-      "title": "McLaren fail to overturn Norris penalty at Abu Dhabi GP",
+      "title": "'This is just the beginning' - Antonelli receives his Drivers' Championship trophy",
+      "link": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-12T15:36:00.000Z",
+      "summary": "Kimi Antonelli collects his 2026 F1 Drivers' Championship trophy at the FIA Awards, declaring 'this is just the beginning' as he pays tribute to the Mercedes team."
+    },
+    {
+      "title": "Antonelli collects F1 championship trophy",
+      "link": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "summary": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai."
+    },
+    {
+      "title": "McLaren bemoan 'unanswered questions' as Norris penalty review rejected",
       "link": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-12T09:06:00.000Z",
@@ -190,20 +204,6 @@
       "summary": "Ayumu Iwasa has made a shock switch from Honda to Toyota for 2027, and will drive for the KCMG team in this week’s Super Formula post-season test for Suzuka. Iwasa has combined Super Formula with Red Bull Formula 1 test…"
     },
     {
-      "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
-      "link": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T17:30:00.000Z",
-      "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter."
-    },
-    {
-      "title": "Verstappen reveals final-lap tears having promised family win after uncle's death",
-      "link": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-06T16:40:00.000Z",
-      "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death."
-    },
-    {
       "title": "Dunne wins F2 title after Tsolov taken out of decider",
       "link": "https://www.autosport.com/formula2/news/dunne-wins-f2-title-after-tsolov-taken-out-of-decider/10880900/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -267,6 +267,13 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
+      "title": "What struck me most about Antonelli just hours after his title win",
+      "link": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City."
+    },
+    {
       "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
       "link": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
       "source": "Formula 1 Official",
@@ -328,13 +335,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": ""
-    },
-    {
-      "title": "The highs and lows of Williams’ season",
-      "link": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Carlos Sainz and Alex Albon faced a challenging season in 2026, with Williams slipping backwards to a final position of P9."
     }
   ]
 }
