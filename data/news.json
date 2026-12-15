@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:09:19.176Z",
+  "updatedAt": "2026-12-15T05:31:36.129Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -22,7 +22,28 @@
   ],
   "items": [
     {
-      "title": "'This is just the beginning' - Antonelli receives his Drivers' Championship trophy",
+      "title": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
+      "link": "https://www.skysports.com/f1/news/12433/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-14T21:45:00.000Z",
+      "summary": "Ferrari drivers Lewis Hamilton and Charles Leclerc will be \"shocked\" by Fred Vasseur's sudden departure from his role as team principal, according to Martin Brundle."
+    },
+    {
+      "title": "Who could replace Vasseur at Ferrari?",
+      "link": "https://www.skysports.com/f1/news/12433/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-14T15:53:00.000Z",
+      "summary": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed."
+    },
+    {
+      "title": "Vasseur resigns as Ferrari team principal",
+      "link": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-14T09:21:00.000Z",
+      "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\"."
+    },
+    {
+      "title": "'This is just the beginning' - Antonelli pays tribute to Mercedes team",
       "link": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-12T15:36:00.000Z",
@@ -169,13 +190,6 @@
       "summary": "Runners from all 11 Formula 1 teams, plus F1 and the FIA, will take part in the 2027 London Marathon in April to raise money for two charities close to the sport's heart, the Grand Prix Trust and The Brain & Spine Found…"
     },
     {
-      "title": "Sky Sports F1's funniest moments of 2026!",
-      "link": "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-08T06:00:00.000Z",
-      "summary": "Watch Sky Sports F1's funniest moments of 2026!"
-    },
-    {
       "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
       "link": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
       "source": "Sky Sports F1",
@@ -190,13 +204,6 @@
       "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\"."
     },
     {
-      "title": "McLaren weighing up possible penalty challenge",
-      "link": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-07T11:37:00.000Z",
-      "summary": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to R…"
-    },
-    {
       "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
       "link": "https://www.autosport.com/super-formula/news/iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881158/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -209,13 +216,6 @@
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-06T10:01:05.000Z",
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
-    },
-    {
-      "title": "F1 2027: Calendar, line-ups, regulation changes, how to watch on Sky Sports",
-      "link": "https://www.skysports.com/f1/news/12433/13618431/f1-2027-calendar-race-schedule-highlights-results-sprint-venues-driver-line-ups-regulation-changes-live-sky-sports-coverage",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-03T09:50:00.000Z",
-      "summary": "As 2026 comes to a close, here's all you need to know about the 2027 Formula 1 season when Kimi Antonelli will defend his world title."
     },
     {
       "title": "Browning reveals hardest aspect of maiden Super Formula season",
@@ -267,6 +267,55 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
+      "title": "6 Winners and 5 Losers from the 2026 season",
+      "link": "https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "As the dust settles on a memorable 2026 season, which featured a range of emotions for drivers and teams up and down the grid, we pick our winners and losers…"
+    },
+    {
+      "title": "Why Vasseur has walked away from Ferrari on his own terms",
+      "link": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Following the news that Fred Vasseur has resigned from his role as Ferrari Team Principal, Lawrence Barretto examines what led up to his departure, as well as what steps the team might take next."
+    },
+    {
+      "title": "The key moments of Vasseur’s stint as Ferrari team boss",
+      "link": "https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "On Monday morning, Ferrari made the shock announcement that they had accepted Fred Vasseur’s resignation as Team Principal – ending a four-year stint full of highs, lows and everything in between. With the dust settling…"
+    },
+    {
+      "title": "The statistics from Vasseur’s four-season reign at Ferrari",
+      "link": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1.com takes a look at the key numbers and statistics from Fred Vasseur's time at Ferrari following news of the Frenchman's resignation."
+    },
+    {
+      "title": "VOTE: Choose your favourite race of the 2026 Formula 1 season",
+      "link": "https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "A new generation of cars, a new World Champion and plenty of memorable moments – the 2026 Formula 1 season has given us plenty to look back on. But which race was your favourite? Watch the highlights and cast your vote …"
+    },
+    {
+      "title": "Ferrari chairman John Elkann reacts to Vasseur’s departure",
+      "link": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "John Elkann, Executive Chairman at Ferrari, has shared his response to the resignation of Team Principal Fred Vasseur."
+    },
+    {
+      "title": "Ferrari announce shock resignation of Vasseur as team boss",
+      "link": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Ferrari have announced that they have accepted the resignation of Fred Vasseur from his role as Team Principal and General Manager of Scuderia Ferrari with immediate effect."
+    },
+    {
       "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
       "link": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
       "source": "Formula 1 Official",
@@ -286,55 +335,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City."
-    },
-    {
-      "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
-      "link": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix"
-    },
-    {
-      "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
-      "link": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold."
-    },
-    {
-      "title": "Inside the operation to photograph an F1 season finale",
-      "link": "https://www.formula1.com/en/latest/article/time-and-distance-is-everything-inside-the-huge-operation-to-photograph-f1s-season-finale.5QF7QKql0NZlJgiT4T7Q8I",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Getty Images’ Chief Photographer for Formula 1, Clive Rose, reveals the remarkable coordination required to capture the action and celebrations at the Abu Dhabi Grand Prix."
-    },
-    {
-      "title": "Norris has been a great Champion – and doubtless will be again",
-      "link": "https://www.formula1.com/en/latest/article/norris-has-been-a-great-world-champion-and-doubtless-will-be-again.3DMoGPdniAM5EwSMYzF548",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "F1 Hall of Fame journalist David Tremayne on how Norris has matured this year after clinching the title in 2025."
-    },
-    {
-      "title": "V8 power unit framework approved by FIA for 2030",
-      "link": "https://www.formula1.com/en/latest/article/v8-power-unit-framework-approved-by-fia-for-2030.5sLuRsAlpez9ili2KgTaQo",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "The FIA’s World Motor Sport Council (WMSC) has approved the framework for F1’s 2030 power unit regulations, which will include a return to V8 engines."
-    },
-    {
-      "title": "Why Aston Martin turned to Wheatley",
-      "link": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Aston Martin have appointed Jonathan Wheatley as Team Principal, allowing Adrian Newey to focus on his technical responsibilities. Lawrence Barretto explains why they have made another leadership change following a diff…"
-    },
-    {
-      "title": "Aston Martin announce Wheatley as new Team Principal",
-      "link": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Jonathan Wheatley is joining Aston Martin as their new Team Principal, with the Silverstone-based outfit making another round of managerial changes after the 2026 season."
     }
   ]
 }
