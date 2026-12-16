@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:31:36.129Z",
+  "updatedAt": "2026-12-16T02:00:04.727Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,34 @@
     }
   ],
   "items": [
+    {
+      "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
+      "link": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-15T16:40:00.000Z",
+      "summary": "McLaren have confirmed Gianpiero Lambiase will be able to start work in his role as chief racing officer in July 2027 following his signing from Red Bull."
+    },
+    {
+      "title": "Hamilton releases statement after Vasseur exit at Ferrari",
+      "link": "https://www.skysports.com/f1/news/12433/13624093/lewis-hamilton-releases-statement-following-fred-vasseurs-departure-as-ferrari-team-principal",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-15T13:57:00.000Z",
+      "summary": "Lewis Hamilton says his story in Formula 1 \"wouldn't be the same\" without Fred Vasseur in his first statement since the Frenchman's exit as Ferrari team principal."
+    },
+    {
+      "title": "Ferrari must involve Hamilton in decision over Vasseur replacement",
+      "link": "https://www.skysports.com/f1/news/12433/13623925/ferrari-should-involve-lewis-hamilton-in-decision-over-who-replaces-fred-vasseur-as-team-principal-says-karun-chandhok",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-15T09:00:00.000Z",
+      "summary": "Ferrari should ensure Lewis Hamilton is involved in the process of the Italian squad appointing a new team principal following Fred Vasseur's shock exit, according to Sky Sports F1's Karun Chandhok."
+    },
+    {
+      "title": "Honda reveals expanded Super Formula roster for 2027",
+      "link": "https://www.autosport.com/super-formula/news/honda-reveals-expanded-super-formula-roster-for-2027/10882890/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-15T08:31:16.000Z",
+      "summary": "Honda has revealed its driver line-ups for the 2027 Super Formula season, confirming that Kakunoshin Ohta will defend his title as well as an expansion to 11 cars. Ohta will continue for a fifth successive season at the…"
+    },
     {
       "title": "Brundle: Hamilton and Leclerc will be shocked Vasseur has gone",
       "link": "https://www.skysports.com/f1/news/12433/13623926/fred-vasseur-lewis-hamilton-and-charles-leclerc-will-be-shocked-by-ferrari-team-principals-sudden-exit-says-martin-brundle",
@@ -162,13 +190,6 @@
       "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year."
     },
     {
-      "title": "Hakkinen to make F1 Academy debut in 2027",
-      "link": "https://www.skysports.com/f1/live-blog/12433/13518208/f1-academy-2026-reports-calendar-news-results-standings-and-highlights-for-races-this-season",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-08T10:30:00.000Z",
-      "summary": ""
-    },
-    {
       "title": "Super Formula champion becomes latest Toyota star to make F2 switch",
       "link": "https://www.autosport.com/formula2/news/super-formula-champion-makes-formula-2-switch/10881432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -188,20 +209,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-08T06:00:00.000Z",
       "summary": "Runners from all 11 Formula 1 teams, plus F1 and the FIA, will take part in the 2027 London Marathon in April to raise money for two charities close to the sport's heart, the Grand Prix Trust and The Brain & Spine Found…"
-    },
-    {
-      "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
-      "link": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-07T15:40:00.000Z",
-      "summary": "The Abu Dhabi Grand Prix was an excellent way to polish off the 2026 season. Once again, an excellent job was done all round in making the event happen at all given recent troubles in that region, and frankly the whole …"
-    },
-    {
-      "title": "'Not touching this car again!' - Verstappen skipping post-season test",
-      "link": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-07T12:35:00.000Z",
-      "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\"."
     },
     {
       "title": "Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
@@ -267,6 +274,55 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
+      "title": "Which drivers made the overall 2026 Power Rankings list?",
+      "link": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "In an incredible sophomore season, it was Kimi Antonelli who walked away with the 2026 Drivers’ Championship title. But did the Italian also top the Power Rankings table? And who else impressed our judges over the cours…"
+    },
+    {
+      "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
+      "link": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin."
+    },
+    {
+      "title": "Red Bull confirm departure of Lambiase as new structure announced",
+      "link": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond."
+    },
+    {
+      "title": "Williams announce 2027 season launch and livery reveal date",
+      "link": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Williams have become the first team to confirm a date for their livery reveal ahead of the 2027 season."
+    },
+    {
+      "title": "Hamilton shares heartfelt reaction as Vasseur leaves Ferrari",
+      "link": "https://www.formula1.com/en/latest/article/sharing-this-chapter-has-meant-a-lot-hamilton-shares-heartfelt-reaction-as-vasseur-leaves-ferrari.2dPD1GIhromY2zogaUtYtJ",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Lewis Hamilton took to social media to express his gratitude for the support Fred Vasseur offered throughout his motorsport journey."
+    },
+    {
+      "title": "How Antonelli’s season compares to other young champions'",
+      "link": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1.com crunches the numbers to see how Kimi Antonelli's 2026 season – one in which he became the sport's youngest-ever World Champion – matches up to those who came before him."
+    },
+    {
+      "title": "2026 has been ‘toughest’ season as Williams boss – Vowles",
+      "link": "https://www.formula1.com/en/latest/article/vowles-concedes-2026-has-been-toughest-season-as-williams-boss-after-shocking-year.6hQ0oe7Q2Sf4h9b9jlRDvU",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "James Vowles has reflected on the struggles he faced at the helm of Williams over the 2026 season."
+    },
+    {
       "title": "6 Winners and 5 Losers from the 2026 season",
       "link": "https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt",
       "source": "Formula 1 Official",
@@ -286,55 +342,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "On Monday morning, Ferrari made the shock announcement that they had accepted Fred Vasseur’s resignation as Team Principal – ending a four-year stint full of highs, lows and everything in between. With the dust settling…"
-    },
-    {
-      "title": "The statistics from Vasseur’s four-season reign at Ferrari",
-      "link": "https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "F1.com takes a look at the key numbers and statistics from Fred Vasseur's time at Ferrari following news of the Frenchman's resignation."
-    },
-    {
-      "title": "VOTE: Choose your favourite race of the 2026 Formula 1 season",
-      "link": "https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "A new generation of cars, a new World Champion and plenty of memorable moments – the 2026 Formula 1 season has given us plenty to look back on. But which race was your favourite? Watch the highlights and cast your vote …"
-    },
-    {
-      "title": "Ferrari chairman John Elkann reacts to Vasseur’s departure",
-      "link": "https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "John Elkann, Executive Chairman at Ferrari, has shared his response to the resignation of Team Principal Fred Vasseur."
-    },
-    {
-      "title": "Ferrari announce shock resignation of Vasseur as team boss",
-      "link": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Ferrari have announced that they have accepted the resignation of Fred Vasseur from his role as Team Principal and General Manager of Scuderia Ferrari with immediate effect."
-    },
-    {
-      "title": "'This is just the beginning' – Antonelli collects F1 title trophy",
-      "link": "https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Kimi Antonelli and Mercedes were officially crowned the 2026 Formula 1 World Champions as they collected their trophies at the FIA Awards in Shanghai."
-    },
-    {
-      "title": "The 5 teams who could win the 2027 F1 title",
-      "link": "https://www.formula1.com/en/latest/article/the-5-teams-who-are-most-likely-to-win-the-2027-constructors-championship-title.tCHovqkk5X6NNEOPvB0ae",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "We take a look at which teams are most likely to be celebrating winning the team title in 2027."
-    },
-    {
-      "title": "What struck me most about Antonelli just hours after his title win",
-      "link": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City."
     }
   ]
 }
