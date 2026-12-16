@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:24:51.736Z",
+  "updatedAt": "2026-12-16T21:53:39.638Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Ferrari announce 2027 car launch date and name",
+      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-16T17:41:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "F2 champion Dunne joins Dale Coyne 2027 IndyCar line-up",
+      "link": "https://www.autosport.com/indycar/news/f2-champion-dunne-joins-dale-coyne-2027-indycar-line-up/10883272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
+      "source": "Autosport Single-Seaters",
+      "publishedAt": "2026-12-16T15:25:58.000Z",
+      "summary": "Dale Coyne Racing has completed its 2027 driver line-up by signing Formula 2 champion Alex Dunne to drive the #18 Kingspan Honda entry for the full IndyCar season. The move brings Dunne to North American open-wheel raci…"
+    },
     {
       "title": "McLaren reveal Lambiase start date as Red Bull confirm new racing structure",
       "link": "https://www.skysports.com/f1/news/12433/13624153/mclaren-reveal-start-date-for-gianpiero-lambiase-as-red-bull-announce-new-racing-structure-following-departure-of-max-verstappens-engineer",
@@ -162,13 +176,6 @@
       "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances..."
     },
     {
-      "title": "McLaren's bid to overturn penalty that cost team $10m heard on Friday",
-      "link": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-08T20:11:00.000Z",
-      "summary": "McLaren have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull."
-    },
-    {
       "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
       "link": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
       "source": "Sky Sports F1",
@@ -274,6 +281,48 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
+      "title": "Ferrari reveal launch date and name of 2027 challenger",
+      "link": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed."
+    },
+    {
+      "title": "Ferrari name key qualities required for new Team Principal",
+      "link": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday."
+    },
+    {
+      "title": "Why Antonelli felt his first win unlocked a new level",
+      "link": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "In the latest episode of F1's Beyond The Grid podcast, Kimi Antonelli looked back at how his first Grand Prix victory kickstarted his title-winning 2026 campaign."
+    },
+    {
+      "title": "F1 fashion picks for the Christmas wardrobe wish list",
+      "link": "https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Fashion editors, celebrity stylists and content creators reveal their favourite F1 merchandise and share their tips on how to wear it."
+    },
+    {
+      "title": "LEGO continue with Kosterman for 2027 F1 ACADEMY season",
+      "link": "https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027."
+    },
+    {
+      "title": "The ultimate F1 Christmas gift guide for 2026",
+      "link": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life."
+    },
+    {
       "title": "QUIZ: 10 questions on Kimi Antonelli’s title-winning season",
       "link": "https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q",
       "source": "Formula 1 Official",
@@ -300,48 +349,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Formula 1 President & CEO Stefano Domenicali has written a letter to all F1 fans, celebrating an extraordinary 2026 season and thanking them for the passion that makes the sport so special."
-    },
-    {
-      "title": "Which drivers made the overall 2026 Power Rankings list?",
-      "link": "https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "In an incredible sophomore season, it was Kimi Antonelli who walked away with the 2026 Drivers’ Championship title. But did the Italian also top the Power Rankings table? And who else impressed our judges over the cours…"
-    },
-    {
-      "title": "Remembering Hazel Chapman, F1’s pioneering female team owner",
-      "link": "https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "F1.com looks back at the incredible story of Hazel Chapman, co-founder of Lotus with husband Colin."
-    },
-    {
-      "title": "Red Bull confirm departure of Lambiase as new structure announced",
-      "link": "https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Following the departure of Gianpiero Lambiase, best known for his stint as Max Verstappen’s race engineer, Red Bull have unveiled their new racing structure for 2027 and beyond."
-    },
-    {
-      "title": "Williams announce 2027 season launch and livery reveal date",
-      "link": "https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Williams have become the first team to confirm a date for their livery reveal ahead of the 2027 season."
-    },
-    {
-      "title": "Hamilton shares heartfelt reaction as Vasseur leaves Ferrari",
-      "link": "https://www.formula1.com/en/latest/article/sharing-this-chapter-has-meant-a-lot-hamilton-shares-heartfelt-reaction-as-vasseur-leaves-ferrari.2dPD1GIhromY2zogaUtYtJ",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Lewis Hamilton took to social media to express his gratitude for the support Fred Vasseur offered throughout his motorsport journey."
-    },
-    {
-      "title": "How Antonelli’s season compares to other young champions'",
-      "link": "https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "F1.com crunches the numbers to see how Kimi Antonelli's 2026 season – one in which he became the sport's youngest-ever World Champion – matches up to those who came before him."
     }
   ]
 }
