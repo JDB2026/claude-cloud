@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:29:07.536Z",
+  "updatedAt": "2026-12-18T10:45:06.296Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Ferrari announce exit of second senior figure",
+      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "summary": ""
+    },
     {
       "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
       "link": "https://www.autosport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883578/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
@@ -104,13 +111,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-16T18:15:00.000Z",
       "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking f…"
-    },
-    {
-      "title": "Ferrari announce 2027 car launch date and name",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-16T17:41:00.000Z",
-      "summary": ""
     },
     {
       "title": "F2 champion Dunne joins Dale Coyne 2027 IndyCar line-up",
@@ -351,6 +351,13 @@
       "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
+      "title": "Ferrari announce another senior departure after Vasseur exit",
+      "link": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect."
+    },
+    {
       "title": "Inside the Ferrari media summit days after Vasseur’s departure",
       "link": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
       "source": "Formula 1 Official",
@@ -412,13 +419,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Esmee Kosterman will return for a sophomore F1 ACADEMY season in 2027."
-    },
-    {
-      "title": "The ultimate F1 Christmas gift guide for 2026",
-      "link": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life."
     }
   ]
 }
