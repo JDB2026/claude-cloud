@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:53:25.427Z",
+  "updatedAt": "2026-12-21T08:33:14.703Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Who are pundits' F1 driver and team boss of the year?",
+      "link": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?"
+    },
     {
       "title": "Ferrari axe long-time senior figure days after Vasseur exit",
       "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
@@ -274,13 +281,6 @@
       "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues."
     },
     {
-      "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
-      "link": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-08T13:00:00.000Z",
-      "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year."
-    },
-    {
       "title": "Super Formula champion becomes latest Toyota star to make F2 switch",
       "link": "https://www.autosport.com/formula2/news/super-formula-champion-makes-formula-2-switch/10881432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -342,13 +342,6 @@
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-11-22T06:37:36.000Z",
       "summary": "Tomoki Nojiri ended a year-long Super Formula win drought in the final race of the season at Suzuka on Sunday, beating newly-crowned champion Kakunoshin Ohta. Team Mugen driver Nojiri converted a record-extending 26th p…"
-    },
-    {
-      "title": "Super Formula Suzuka: Ohta takes title in dramatic fashion as Iwasa wins opener",
-      "link": "https://www.autosport.com/super-formula/news/super-formula-suzuka-ohta-takes-title-in-dramatic-fashion-as-iwasa-wins-opener/10876358/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
-      "source": "Autosport Single-Seaters",
-      "publishedAt": "2026-11-21T07:18:58.000Z",
-      "summary": "Kakunoshin Ohta secured the Super Formula title with a race to spare at Suzuka by finishing second behind Ayumu Iwasa, surviving a post-race investigation. Dandelion Racing driver Ohta entered the weekend with a 32.5-po…"
     },
     {
       "title": "What Antonelli’s breakthrough F1 title win means to Italy",
