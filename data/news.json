@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:43:08.730Z",
+  "updatedAt": "2026-12-24T08:27:00.239Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
+      "link": "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "summary": "The sporting calendar is nearly done for another year so it's time to see how much you can remember from 2026 in Sky Sports’ big quiz of the year!"
+    },
+    {
+      "title": "The 2026 Formula 1 awards",
+      "link": "https://www.skysports.com/f1/news/12433/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-24T06:00:00.000Z",
+      "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes."
+    },
     {
       "title": "Ex-team boss Cowell leaves Aston Martin",
       "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
@@ -265,20 +279,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-09T06:00:00.000Z",
       "summary": "Who starred and who struggled in Formula 1 2026? Running through the grid in final Drivers' Championship order, see how this year's stars are rated for their performances..."
-    },
-    {
-      "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
-      "link": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-08T18:10:00.000Z",
-      "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\"."
-    },
-    {
-      "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
-      "link": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-08T15:15:00.000Z",
-      "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues."
     },
     {
       "title": "Super Formula champion becomes latest Toyota star to make F2 switch",
