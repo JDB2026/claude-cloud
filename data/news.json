@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:29:53.364Z",
+  "updatedAt": "2026-12-28T08:47:18.121Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "McLaren 'all in' on keeping Mercedes as engine supplier in 2030",
+      "link": "https://www.skysports.com/f1/news/12433/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-28T07:00:00.000Z",
+      "summary": "McLaren chief Zak Brown says his team will be \"all in\" with their attempts to remain a Mercedes engine customer in the event the Silver Arrows are forced to reduce the number of teams they supply in 2030."
+    },
     {
       "title": "The stories that defined sport in 2026",
       "link": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
@@ -267,13 +274,6 @@
       "summary": "Romain Grosjean has called time on his IndyCar career, leaving his racing plans for 2027 unsettled as opportunities across open-wheel and endurance categories remain tight. The 40-year-old – who previously made 179 Form…"
     },
     {
-      "title": "Alonso reveals who he ranks alongside himself as F1's top four drivers",
-      "link": "https://www.skysports.com/f1/news/12433/13621278/fernando-alonso-reveals-who-he-ranks-alongside-himself-among-f1s-top-four-drivers-following-2026-season",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-10T07:00:00.000Z",
-      "summary": "Fernando Alonso says he still considers himself to be among the top three drivers in Formula 1 and has revealed who he considers to be his strongest rivals on the current grid."
-    },
-    {
       "title": "Herta to drive fourth Team Penske entry in Indianapolis 500",
       "link": "https://www.autosport.com/indycar/news/colton-herta-to-drive-fourth-team-penske-entry-in-indianapolis-500/10881703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -300,6 +300,20 @@
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-06T10:01:05.000Z",
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
+    },
+    {
+      "title": "McLaren’s best and worst moments from 2026",
+      "link": "https://www.formula1.com/en/latest/article/end-of-year-report-mclarens-best-and-worst-moments-from-2026-and-driver-head-to-heads.5rZjxzWlMuLv4OW2GVcEtP",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "McLaren just missed out on third place in the Teams' Championship, but there are positives for the squad to take forward into 2027."
+    },
+    {
+      "title": "The key moments from an unforgettable 2026 season",
+      "link": "https://www.formula1.com/en/latest/article/from-record-breaking-feats-to-shock-leadership-changes-the-key-moments-from-an-unforgettable-2026-season.7458ug1U483afUljfWxvDX",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "There were plenty of big talking points to emerge from an action-packed 2026 championship."
     },
     {
       "title": "The F1 drivers who outperformed their odds in 2026",
@@ -356,20 +370,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris."
-    },
-    {
-      "title": "Audi’s best and worst moments from 2026",
-      "link": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge."
-    },
-    {
-      "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
-      "link": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year."
     }
   ]
 }
