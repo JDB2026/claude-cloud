@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:47:18.121Z",
+  "updatedAt": "2026-12-28T19:51:47.562Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "The most eye-catching sports images of 2026",
+      "link": "https://www.skysports.com/football/story-telling/12433/13628055/the-most-eye-catching-sports-images-of-2026",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "summary": ""
+    },
     {
       "title": "McLaren 'all in' on keeping Mercedes as engine supplier in 2030",
       "link": "https://www.skysports.com/f1/news/12433/13621248/mclaren-chief-zak-brown-all-in-on-keeping-mercedes-as-engine-supplier-if-f1-rules-reduce-power-unit-customers-in-2030",
@@ -258,13 +265,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-10T16:32:00.000Z",
       "summary": "Aston Martin have signed Jonathan Wheatley as their new team principal from January."
-    },
-    {
-      "title": "Fresh details of future F1 engines revealed as V8 return made official",
-      "link": "https://www.skysports.com/f1/news/12433/13622289/f1s-return-to-v8-engines-for-2030-season-made-official-as-fresh-details-including-overtake-mode-revealed-by-fia",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-10T12:35:00.000Z",
-      "summary": "The FIA has revealed fresh details of the engines that Formula 1 will run from 2030 after the return of V8s was rubber-stamped by the World Motor Sport Council."
     },
     {
       "title": "Grosjean on IndyCar exit: \"Time to leave the seat to someone else\"",
