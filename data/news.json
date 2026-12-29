@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:33:57.072Z",
+  "updatedAt": "2026-12-29T18:36:57.599Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Ferrari hold talks with Horner and other candidates",
+      "link": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-29T17:42:00.000Z",
+      "summary": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands."
+    },
+    {
+      "title": "Key Red Bull duo sign long-term contract extensions",
+      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "summary": ""
+    },
     {
       "title": "The most eye-catching sports images of 2026",
       "link": "https://www.skysports.com/football/story-telling/12433/13628055/the-most-eye-catching-sports-images-of-2026",
@@ -62,13 +76,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-24T06:00:00.000Z",
       "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes."
-    },
-    {
-      "title": "Ex-team boss Cowell leaves Aston Martin",
-      "link": "https://www.skysports.com/f1/live-blog/12433/12466779/f1-news-rumours-and-gossip-formula-1-latest-updates-on-teams-driver-transfer-market-and-contracts",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "summary": ""
     },
     {
       "title": "Who are pundits' F1 driver and team boss of the year?",
@@ -260,13 +267,6 @@
       "summary": "Nirei Fukuzumi concluded post-season Super Formula testing at Suzuka with the fastest time overall as Honda junior Taito Kato set the best time of the rookie drivers present. Rookie Racing Toyota driver Fukuzumi posted …"
     },
     {
-      "title": "Aston Martin sign Wheatley as new team boss in Newey reunion",
-      "link": "https://www.skysports.com/f1/news/12433/13621307/jonathan-wheatley-joining-aston-martin-as-team-principal-from-2027-reporting-to-adrian-newey",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-10T16:32:00.000Z",
-      "summary": "Aston Martin have signed Jonathan Wheatley as their new team principal from January."
-    },
-    {
       "title": "Grosjean on IndyCar exit: \"Time to leave the seat to someone else\"",
       "link": "https://www.autosport.com/indycar/news/grosjean-reflects-on-indycar-exit/10881941/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -300,6 +300,20 @@
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-06T10:01:05.000Z",
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
+    },
+    {
+      "title": "The F1 team bosses choose their top 10 drivers of 2026",
+      "link": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year."
+    },
+    {
+      "title": "Red Bull’s best and worst moments from 2026",
+      "link": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1."
     },
     {
       "title": "McLaren’s best and worst moments from 2026",
@@ -356,20 +370,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season."
-    },
-    {
-      "title": "Haas’ best and worst moments from 2026",
-      "link": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "It was a season of ups and downs for Haas in 2026."
-    },
-    {
-      "title": "10 of the best F1 Secret Santa gifts",
-      "link": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris."
     }
   ]
 }
