@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:37:07.495Z",
+  "updatedAt": "2026-12-31T02:16:25.034Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "Norris, Bairstow feature on King's New Year's Honours list",
+      "link": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-30T22:30:00.000Z",
+      "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list."
+    },
     {
       "title": "Wolff reveals 'yellow card' warning from go-karting son",
       "link": "https://www.skysports.com/f1/news/12433/13622098/mercedes-boss-toto-wolff-opens-up-on-being-a-parent-to-child-in-motorsport-with-son-in-go-karting",
@@ -230,13 +237,6 @@
       "source": "Sky Sports F1",
       "publishedAt": "2026-12-14T09:21:00.000Z",
       "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\"."
-    },
-    {
-      "title": "'This is just the beginning' - Antonelli pays tribute to Mercedes team",
-      "link": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-12T15:36:00.000Z",
-      "summary": "Kimi Antonelli collects his 2026 F1 Drivers' Championship trophy at the FIA Awards, declaring 'this is just the beginning' as he pays tribute to the Mercedes team."
     },
     {
       "title": "Antonelli collects F1 championship trophy",
