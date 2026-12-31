@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:16:25.034Z",
+  "updatedAt": "2026-12-31T09:44:41.896Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "What unmissable sporting moments are coming up in 2027?",
+      "link": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "source": "Sky Sports F1",
+      "publishedAt": "2026-12-31T07:00:00.000Z",
+      "summary": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top sto…"
+    },
     {
       "title": "Norris, Bairstow feature on King's New Year's Honours list",
       "link": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
@@ -239,13 +246,6 @@
       "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\"."
     },
     {
-      "title": "Antonelli collects F1 championship trophy",
-      "link": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "summary": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai."
-    },
-    {
       "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
       "link": "https://www.autosport.com/super-formula/news/jack-doohans-confidence-rebuilt-with-second-super-formula-test-after-bruising-2025-outing/10882231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -300,6 +300,13 @@
       "source": "Autosport Single-Seaters",
       "publishedAt": "2026-12-06T10:01:05.000Z",
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
+    },
+    {
+      "title": "Why the winter break is the perfect time for F1 bettors",
+      "link": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February."
     },
     {
       "title": "The F1 team bosses choose their top 10 drivers of 2026",
@@ -363,13 +370,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025."
-    },
-    {
-      "title": "The incredible stats behind the 2026 F1 season",
-      "link": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season."
     }
   ]
 }
