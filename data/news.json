@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:55:55.968Z",
+  "updatedAt": "2027-01-01T12:22:54.995Z",
   "sources": [
     {
       "name": "Formula 1 Official",
@@ -21,6 +21,13 @@
     }
   ],
   "items": [
+    {
+      "title": "When are F1 teams launching 2027 cars and liveries?",
+      "link": "https://www.skysports.com/f1/news/12433/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
+      "source": "Sky Sports F1",
+      "publishedAt": "2027-01-01T07:00:00.000Z",
+      "summary": "Keep up with all the latest confirmed dates for Formula 1 pre-season when teams will reveal their new cars and liveries for the 2027 campaign."
+    },
     {
       "title": "What unmissable sporting moments are coming up in 2027?",
       "link": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
@@ -239,13 +246,6 @@
       "summary": "Ferrari are searching for their sixth team principal in 13 years after Fred Vasseur's exit from Formula 1's most-scrutinised job was confirmed."
     },
     {
-      "title": "Vasseur resigns as Ferrari team principal",
-      "link": "https://www.skysports.com/f1/news/12433/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal",
-      "source": "Sky Sports F1",
-      "publishedAt": "2026-12-14T09:21:00.000Z",
-      "summary": "Fred Vasseur has resigned as Ferrari's team principal and general manager with immediate effect due to \"personal reasons\"."
-    },
-    {
       "title": "Doohan's confidence 'rebuilt' with second Super Formula test after bruising 2025 outing",
       "link": "https://www.autosport.com/super-formula/news/jack-doohans-confidence-rebuilt-with-second-super-formula-test-after-bruising-2025-outing/10882231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-SINGLE-SEATERS&utm_term=News&utm_content=uk",
       "source": "Autosport Single-Seaters",
@@ -302,6 +302,20 @@
       "summary": "Alex Dunne has won the Formula 2 championship in the Abu Dhabi title decider after Nikola Tsolov was taken out of the feature race on lap one. Dunne was the favourite going into the final contest of the season despite T…"
     },
     {
+      "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
+      "link": "https://www.formula1.com/en/latest/article/lawrence-barrettos-5-bold-predictions-for-the-2027-season.4yfR2wuVaUifHgEl5qG3Xl",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Ahead of the 2027 campaign, F1.com's Lawrence Barretto shares his five bold predictions for the season ahead."
+    },
+    {
+      "title": "Perez evaluates the success of his return to F1 with Cadillac",
+      "link": "https://www.formula1.com/en/latest/article/perez-really-happy-with-return-to-f1-as-he-evaluates-promising-first-season-at-cadillac.2l8x4W2azgpzq2lC7BH52r",
+      "source": "Formula 1 Official",
+      "publishedAt": null,
+      "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac."
+    },
+    {
       "title": "Norris appointed MBE in New Year Honours list",
       "link": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
       "source": "Formula 1 Official",
@@ -356,20 +370,6 @@
       "source": "Formula 1 Official",
       "publishedAt": null,
       "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards."
-    },
-    {
-      "title": "Racing Bulls’ best and worst moments from 2026",
-      "link": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "Racing Bulls achieved their highest-ever result in the Teams’ Championship, taking the ‘best of the rest’ crown in P5."
-    },
-    {
-      "title": "The F1 drivers' best side quests of 2026",
-      "link": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
-      "source": "Formula 1 Official",
-      "publishedAt": null,
-      "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris."
     }
   ]
 }
